@@ -1,0 +1,3456 @@
+{
+  "group": [
+    {
+      "key": "群管理",
+      "title": "群管理",
+      "sections": [
+        {
+          "title": "群配置管理",
+          "color": "#805e44",
+          "items": [
+            {
+              "description": "配置引导",
+              "usage": "配置引导 [授权／绑定／订阅／高级授权／状态]",
+              "tag": "",
+              "subheading": ""
+            },
+            {
+              "description": "继续配置",
+              "usage": "下一步",
+              "tag": "群管理",
+              "subheading": ""
+            },
+            {
+              "description": "启用机器人",
+              "usage": "激活",
+              "tag": "群管理",
+              "subheading": ""
+            },
+            {
+              "description": "关闭机器人",
+              "usage": "禁用",
+              "tag": "群管理",
+              "subheading": ""
+            },
+            {
+              "description": "查看bot配置",
+              "usage": "群状态｜群配置｜菜单",
+              "tag": "",
+              "subheading": ""
+            },
+            {
+              "description": "查看全部群参数",
+              "usage": "群参数",
+              "tag": "",
+              "subheading": ""
+            },
+            {
+              "description": "查看群参数",
+              "usage": "群参数 <参数别名>",
+              "tag": "",
+              "subheading": ""
+            },
+            {
+              "description": "更新群参数",
+              "usage": "更新群参数｜更新群配置 <参数别名> <值>",
+              "tag": "按参数权限",
+              "subheading": ""
+            },
+            {
+              "description": "迁移群配置",
+              "usage": "迁移配置 <群ID或群号>",
+              "tag": "本群管理；含订阅、避雷清单和有效提醒",
+              "subheading": ""
+            },
+            {
+              "description": "开启兼容模式",
+              "usage": "开启兼容模式｜启用兼容模式",
+              "tag": "QQ · 群管理",
+              "subheading": ""
+            },
+            {
+              "description": "关闭兼容模式",
+              "usage": "关闭兼容模式｜禁用兼容模式",
+              "tag": "QQ · 群管理",
+              "subheading": ""
+            },
+            {
+              "description": "功能授权",
+              "usage": "暗号 <暗号>",
+              "tag": "",
+              "subheading": ""
+            },
+            {
+              "description": "绑定服务器",
+              "usage": "绑定 <服务器名>",
+              "tag": "群管理",
+              "subheading": ""
+            }
+          ],
+          "note": "",
+          "introduction": "",
+          "paid": false
+        },
+        {
+          "title": "插件与命令管理",
+          "color": "#6a617f",
+          "items": [
+            {
+              "description": "查看插件",
+              "usage": "插件列表",
+              "tag": "",
+              "subheading": ""
+            },
+            {
+              "description": "插件管理",
+              "usage": "启用插件｜关闭插件 <插件名>",
+              "tag": "群管理",
+              "subheading": ""
+            },
+            {
+              "description": "查看已禁用命令",
+              "usage": "禁用命令",
+              "tag": "群管理",
+              "subheading": ""
+            },
+            {
+              "description": "禁用命令",
+              "usage": "禁用命令｜关闭命令 <命令关键词>",
+              "tag": "群管理",
+              "subheading": ""
+            },
+            {
+              "description": "解除禁用命令",
+              "usage": "解除禁用命令｜取消禁用命令｜解除命令｜开放命令 <命令词>",
+              "tag": "群管理",
+              "subheading": ""
+            }
+          ],
+          "note": "",
+          "introduction": "",
+          "paid": false
+        },
+        {
+          "title": "机器人消息管理",
+          "color": "#417979",
+          "items": [
+            {
+              "description": "添加机器人为好友",
+              "usage": "领养机器人｜领养",
+              "tag": "QQ",
+              "subheading": ""
+            },
+            {
+              "description": "官Q机器人授权指引",
+              "usage": "主动授权｜免艾特 [群号]",
+              "tag": "QQ",
+              "subheading": ""
+            },
+            {
+              "description": "智能助手开关",
+              "usage": "开启智能助手｜关闭智能助手",
+              "tag": "群管理",
+              "subheading": ""
+            },
+            {
+              "description": "机器人搭话",
+              "usage": "开启群搭话｜关闭群搭话",
+              "tag": "群管理",
+              "subheading": ""
+            },
+            {
+              "description": "设置机器人性格",
+              "usage": "设置人设 <25字以内的单行内容>",
+              "tag": "群管理 · 审核通过后生效",
+              "subheading": ""
+            },
+            {
+              "description": "恢复默认性格",
+              "usage": "重置人设",
+              "tag": "群管理",
+              "subheading": ""
+            },
+            {
+              "description": "入群播报管理",
+              "usage": "开启入群播报｜关闭入群播报",
+              "tag": "群管理",
+              "subheading": ""
+            },
+            {
+              "description": "退群播报管理",
+              "usage": "开启退群播报｜关闭退群播报",
+              "tag": "群管理",
+              "subheading": ""
+            },
+            {
+              "description": "查看定时提醒",
+              "usage": "定时提醒",
+              "tag": "",
+              "subheading": ""
+            },
+            {
+              "description": "新增定时提醒",
+              "usage": "定时提醒 <日期或周期> <正文或附图>",
+              "tag": "群管理",
+              "subheading": ""
+            },
+            {
+              "description": "删除定时提醒",
+              "usage": "取消定时提醒 <序号>",
+              "tag": "群管理",
+              "subheading": ""
+            },
+            {
+              "description": "添加彩蛋",
+              "usage": "彩蛋 @用户 <关键词或艾特全体> [关键词] [图片链接或文件名]",
+              "tag": "群管理",
+              "subheading": ""
+            },
+            {
+              "description": "删除彩蛋",
+              "usage": "删除彩蛋 @用户",
+              "tag": "群管理",
+              "subheading": ""
+            },
+            {
+              "description": "添加彩蛋事件",
+              "usage": "添加彩蛋事件 @用户 <艾特全体或关键词>",
+              "tag": "群管理",
+              "subheading": ""
+            },
+            {
+              "description": "删除彩蛋事件",
+              "usage": "删除彩蛋事件 @用户 <艾特全体或关键词>",
+              "tag": "群管理",
+              "subheading": ""
+            }
+          ],
+          "note": "彩蛋须真实 @ 用户；关键词事件必填关键词，未附图时按提示补图。",
+          "introduction": "",
+          "paid": false
+        },
+        {
+          "title": "群消息管理",
+          "color": "#946054",
+          "items": [
+            {
+              "description": "查看违禁词",
+              "usage": "群违禁词｜违禁词",
+              "tag": "",
+              "subheading": ""
+            },
+            {
+              "description": "管理违禁词",
+              "usage": "新增违禁词｜删除违禁词 <关键词...>",
+              "tag": "群管理",
+              "subheading": ""
+            },
+            {
+              "description": "查看避雷清单",
+              "usage": "避雷｜避雷清单｜黑名单",
+              "tag": "",
+              "subheading": ""
+            },
+            {
+              "description": "添加避雷",
+              "usage": "避雷 <昵称或QQ号> [原因]",
+              "tag": "",
+              "subheading": ""
+            },
+            {
+              "description": "删除避雷",
+              "usage": "删除避雷｜解除避雷 <序号或昵称或关键词>",
+              "tag": "",
+              "subheading": ""
+            },
+            {
+              "description": "bot自动避雷",
+              "usage": "开启自动拒绝避雷用户｜关闭自动拒绝避雷用户",
+              "tag": "群管理",
+              "subheading": ""
+            },
+            {
+              "description": "查看自动避雷记录",
+              "usage": "自动拒绝记录｜避雷拒绝记录 [页码]",
+              "tag": "",
+              "subheading": ""
+            },
+            {
+              "description": "重置游戏积分",
+              "usage": "重置积分",
+              "tag": "群管理 · 按提示确认",
+              "subheading": ""
+            }
+          ],
+          "note": "QQ 官方避雷仅支持昵称匹配；功能受平台能力与机器人权限限制。",
+          "introduction": "",
+          "paid": false
+        }
+      ]
+    },
+    {
+      "key": "群游戏",
+      "title": "群游戏",
+      "sections": [
+        {
+          "title": "游戏目录与通用操作",
+          "color": "#537a62",
+          "items": [
+            {
+              "description": "群游戏目录",
+              "usage": "群游戏",
+              "tag": "",
+              "subheading": ""
+            },
+            {
+              "description": "查看游戏规则",
+              "usage": "游戏规则 [游戏名]",
+              "tag": "",
+              "subheading": ""
+            },
+            {
+              "description": "游戏提示",
+              "usage": "提示 [游戏名]",
+              "tag": "",
+              "subheading": ""
+            },
+            {
+              "description": "结束游戏对局",
+              "usage": "结束游戏｜结束",
+              "tag": "",
+              "subheading": ""
+            },
+            {
+              "description": "群游戏积分榜",
+              "usage": "积分排行榜｜排行榜｜群榜单｜积分榜",
+              "tag": "",
+              "subheading": ""
+            },
+            {
+              "description": "查看个人积分",
+              "usage": "我的积分｜查询积分",
+              "tag": "当前群",
+              "subheading": ""
+            }
+          ],
+          "note": "对局中查看游戏规则、提示可省略游戏名；猜题直接发送答案，猜拳使用按钮。",
+          "introduction": "",
+          "paid": false
+        },
+        {
+          "title": "猜成语",
+          "color": "#967447",
+          "items": [
+            {
+              "description": "开始对局",
+              "usage": "猜成语",
+              "tag": "",
+              "subheading": ""
+            },
+            {
+              "description": "结束对局",
+              "usage": "结束｜结束猜成语",
+              "tag": "",
+              "subheading": ""
+            },
+            {
+              "description": "查看规则",
+              "usage": "游戏规则 猜成语",
+              "tag": "",
+              "subheading": ""
+            },
+            {
+              "description": "查看提示",
+              "usage": "提示｜提示 猜成语",
+              "tag": "",
+              "subheading": ""
+            },
+            {
+              "description": "查看帮助",
+              "usage": "猜成语帮助｜猜成语说明｜成语帮助｜成语说明",
+              "tag": "",
+              "subheading": ""
+            }
+          ],
+          "note": "",
+          "introduction": "",
+          "paid": false
+        },
+        {
+          "title": "猜单词",
+          "color": "#567594",
+          "items": [
+            {
+              "description": "开始对局",
+              "usage": "猜单词",
+              "tag": "",
+              "subheading": ""
+            },
+            {
+              "description": "结束对局",
+              "usage": "结束｜结束猜单词",
+              "tag": "",
+              "subheading": ""
+            },
+            {
+              "description": "查看规则",
+              "usage": "游戏规则 猜单词",
+              "tag": "",
+              "subheading": ""
+            },
+            {
+              "description": "查看提示",
+              "usage": "提示｜提示 猜单词",
+              "tag": "",
+              "subheading": ""
+            },
+            {
+              "description": "查看帮助",
+              "usage": "猜单词帮助｜猜单词说明｜单词帮助｜单词说明",
+              "tag": "",
+              "subheading": ""
+            }
+          ],
+          "note": "",
+          "introduction": "",
+          "paid": false
+        },
+        {
+          "title": "谐音梗",
+          "color": "#977059",
+          "items": [
+            {
+              "description": "开始对局",
+              "usage": "谐音梗",
+              "tag": "",
+              "subheading": ""
+            },
+            {
+              "description": "结束对局",
+              "usage": "结束｜结束谐音梗",
+              "tag": "",
+              "subheading": ""
+            },
+            {
+              "description": "查看规则",
+              "usage": "游戏规则 谐音梗",
+              "tag": "",
+              "subheading": ""
+            },
+            {
+              "description": "查看提示",
+              "usage": "提示｜提示 谐音梗",
+              "tag": "",
+              "subheading": ""
+            },
+            {
+              "description": "跳过本轮",
+              "usage": "跳过",
+              "tag": "",
+              "subheading": ""
+            },
+            {
+              "description": "查看成绩",
+              "usage": "谐音梗战况",
+              "tag": "",
+              "subheading": ""
+            },
+            {
+              "description": "查看帮助",
+              "usage": "谐音梗帮助｜谐音梗说明",
+              "tag": "",
+              "subheading": ""
+            }
+          ],
+          "note": "",
+          "introduction": "",
+          "paid": false
+        },
+        {
+          "title": "歇后语",
+          "color": "#8b6284",
+          "items": [
+            {
+              "description": "开始对局",
+              "usage": "歇后语",
+              "tag": "",
+              "subheading": ""
+            },
+            {
+              "description": "结束对局",
+              "usage": "结束｜结束歇后语",
+              "tag": "",
+              "subheading": ""
+            },
+            {
+              "description": "查看规则",
+              "usage": "游戏规则 歇后语",
+              "tag": "",
+              "subheading": ""
+            },
+            {
+              "description": "查看提示",
+              "usage": "提示｜提示 歇后语",
+              "tag": "",
+              "subheading": ""
+            },
+            {
+              "description": "查看成绩",
+              "usage": "歇后语战况",
+              "tag": "",
+              "subheading": ""
+            },
+            {
+              "description": "查看帮助",
+              "usage": "歇后语帮助｜歇后语说明",
+              "tag": "",
+              "subheading": ""
+            }
+          ],
+          "note": "",
+          "introduction": "",
+          "paid": false
+        },
+        {
+          "title": "猜拳",
+          "color": "#627b96",
+          "items": [
+            {
+              "description": "公开应战或指定邀请",
+              "usage": "猜拳 [积分] [@成员]",
+              "tag": "QQ · 默认10分，范围1至可用积分",
+              "subheading": ""
+            },
+            {
+              "description": "查看比分",
+              "usage": "猜拳战况",
+              "tag": "",
+              "subheading": ""
+            },
+            {
+              "description": "查看规则",
+              "usage": "猜拳规则｜游戏规则 猜拳",
+              "tag": "",
+              "subheading": ""
+            },
+            {
+              "description": "取消或中止",
+              "usage": "结束猜拳",
+              "tag": "开局后仅群管理",
+              "subheading": ""
+            }
+          ],
+          "note": "双方等额对赌，仅预留积分，胜负确定后转分；每轮10秒，先赢三局获胜，5轮后最多加赛3轮。加赛结束按总胜场判胜，同分不扣分；重启丢弃旧局。",
+          "introduction": "",
+          "paid": false
+        },
+        {
+          "title": "奇遇碰瓷",
+          "color": "#94642f",
+          "items": [
+            {
+              "description": "碰一次奇遇",
+              "usage": "奇遇碰瓷｜碰瓷",
+              "tag": "每人每群每天前三次免费，之后 5 分/次",
+              "subheading": ""
+            },
+            {
+              "description": "查看个人群像图鉴",
+              "usage": "奇遇图鉴",
+              "tag": "本群收藏，重复获得描金",
+              "subheading": ""
+            },
+            {
+              "description": "查看规则",
+              "usage": "游戏规则 奇遇碰瓷｜奇遇碰瓷规则",
+              "tag": "",
+              "subheading": ""
+            }
+          ],
+          "note": "",
+          "introduction": "",
+          "paid": false
+        },
+        {
+          "title": "驭兽奇缘",
+          "color": "#597451",
+          "items": [
+            {
+              "description": "查看宠物菜单",
+              "usage": "宠物 菜单｜宠物｜云宠物｜驭兽奇缘",
+              "tag": "",
+              "subheading": "入口与资料"
+            },
+            {
+              "description": "查看玩法帮助",
+              "usage": "宠物 帮助",
+              "tag": "",
+              "subheading": ""
+            },
+            {
+              "description": "查看游戏规则",
+              "usage": "游戏规则 宠物｜游戏规则 云宠物｜游戏规则 驭兽奇缘",
+              "tag": "",
+              "subheading": ""
+            },
+            {
+              "description": "结缘宠物",
+              "usage": "宠物 结缘｜领养宠物",
+              "tag": "",
+              "subheading": ""
+            },
+            {
+              "description": "查看宠物档案",
+              "usage": "宠物 档案 [@群友]",
+              "tag": "",
+              "subheading": ""
+            },
+            {
+              "description": "修改宠物名字",
+              "usage": "宠物 改名 <新名字>",
+              "tag": "",
+              "subheading": ""
+            },
+            {
+              "description": "查看宠物心愿",
+              "usage": "宠物 心愿",
+              "tag": "",
+              "subheading": ""
+            },
+            {
+              "description": "查看宠物成就",
+              "usage": "宠物 成就",
+              "tag": "",
+              "subheading": ""
+            },
+            {
+              "description": "查看旅行日记",
+              "usage": "宠物 日记 [页码]",
+              "tag": "",
+              "subheading": ""
+            },
+            {
+              "description": "查看重要回忆",
+              "usage": "宠物 回忆 [页码]",
+              "tag": "",
+              "subheading": ""
+            },
+            {
+              "description": "查看照顾菜单",
+              "usage": "宠物 照顾",
+              "tag": "",
+              "subheading": "日常照顾"
+            },
+            {
+              "description": "查看食物补给",
+              "usage": "宠物 补给",
+              "tag": "",
+              "subheading": ""
+            },
+            {
+              "description": "陪伴宠物",
+              "usage": "宠物 陪伴",
+              "tag": "",
+              "subheading": ""
+            },
+            {
+              "description": "抚摸宠物",
+              "usage": "宠物 摸摸",
+              "tag": "",
+              "subheading": ""
+            },
+            {
+              "description": "喂食宠物",
+              "usage": "宠物 喂食 [食物名称]",
+              "tag": "",
+              "subheading": ""
+            },
+            {
+              "description": "陪宠物玩耍",
+              "usage": "宠物 玩耍 [玩具名称]",
+              "tag": "",
+              "subheading": ""
+            },
+            {
+              "description": "带宠物散步",
+              "usage": "宠物 散步",
+              "tag": "",
+              "subheading": ""
+            },
+            {
+              "description": "清洁宠物",
+              "usage": "宠物 清洁",
+              "tag": "",
+              "subheading": ""
+            },
+            {
+              "description": "照料宠物",
+              "usage": "宠物 照料",
+              "tag": "",
+              "subheading": ""
+            },
+            {
+              "description": "宠物作息",
+              "usage": "宠物 休息｜宠物 起床",
+              "tag": "",
+              "subheading": ""
+            },
+            {
+              "description": "查看旅行地图",
+              "usage": "宠物 地图",
+              "tag": "",
+              "subheading": "旅行与偏好"
+            },
+            {
+              "description": "安排宠物旅行",
+              "usage": "宠物 旅行 [地点名称]",
+              "tag": "",
+              "subheading": ""
+            },
+            {
+              "description": "查看旅行进度",
+              "usage": "宠物 行程",
+              "tag": "",
+              "subheading": ""
+            },
+            {
+              "description": "提前召回宠物",
+              "usage": "宠物 召回",
+              "tag": "",
+              "subheading": ""
+            },
+            {
+              "description": "自主旅行设置",
+              "usage": "宠物 自主旅行 <开启或关闭>",
+              "tag": "",
+              "subheading": ""
+            },
+            {
+              "description": "旅行提醒设置",
+              "usage": "宠物 旅行提醒 <开启或关闭>",
+              "tag": "",
+              "subheading": ""
+            },
+            {
+              "description": "社交模式设置",
+              "usage": "宠物 社交 <关闭或友善或开放>",
+              "tag": "",
+              "subheading": ""
+            },
+            {
+              "description": "查看生活偏好",
+              "usage": "宠物 偏好",
+              "tag": "",
+              "subheading": ""
+            },
+            {
+              "description": "查看其他设置",
+              "usage": "宠物 设置",
+              "tag": "",
+              "subheading": ""
+            },
+            {
+              "description": "查看宠物商店",
+              "usage": "宠物 商店",
+              "tag": "",
+              "subheading": "商店与成长"
+            },
+            {
+              "description": "购买宠物物品",
+              "usage": "宠物 购买 <商品名称>",
+              "tag": "",
+              "subheading": ""
+            },
+            {
+              "description": "使用宠物物品",
+              "usage": "宠物 使用 <商品名称>",
+              "tag": "",
+              "subheading": ""
+            },
+            {
+              "description": "查看宠物背包",
+              "usage": "宠物 背包",
+              "tag": "",
+              "subheading": ""
+            },
+            {
+              "description": "查看宠物收藏",
+              "usage": "宠物 收藏",
+              "tag": "",
+              "subheading": ""
+            },
+            {
+              "description": "查看小院装扮",
+              "usage": "宠物 装扮",
+              "tag": "",
+              "subheading": ""
+            },
+            {
+              "description": "收起小院装饰",
+              "usage": "宠物 卸下装饰 <槽位>",
+              "tag": "",
+              "subheading": ""
+            },
+            {
+              "description": "查看宠物称号",
+              "usage": "宠物 称号",
+              "tag": "",
+              "subheading": ""
+            },
+            {
+              "description": "查看宠物本领",
+              "usage": "宠物 技能",
+              "tag": "",
+              "subheading": ""
+            },
+            {
+              "description": "装备宠物本领",
+              "usage": "宠物 装备技能 <技能名称> <槽位>",
+              "tag": "",
+              "subheading": ""
+            },
+            {
+              "description": "卸下宠物本领",
+              "usage": "宠物 卸下技能 <槽位>",
+              "tag": "",
+              "subheading": ""
+            },
+            {
+              "description": "查看宠物朋友",
+              "usage": "宠物 朋友",
+              "tag": "",
+              "subheading": "朋友与活动"
+            },
+            {
+              "description": "查看伙伴关系",
+              "usage": "宠物 关系 @群友",
+              "tag": "",
+              "subheading": ""
+            },
+            {
+              "description": "拜访群友宠物",
+              "usage": "宠物 拜访 @群友",
+              "tag": "",
+              "subheading": ""
+            },
+            {
+              "description": "邀请伙伴散步",
+              "usage": "宠物 邀约 @群友",
+              "tag": "",
+              "subheading": ""
+            },
+            {
+              "description": "查看待赴邀约",
+              "usage": "宠物 待赴之约",
+              "tag": "",
+              "subheading": ""
+            },
+            {
+              "description": "查看宠物活动",
+              "usage": "宠物 活动",
+              "tag": "",
+              "subheading": ""
+            },
+            {
+              "description": "迁移宠物家园",
+              "usage": "宠物 搬家",
+              "tag": "",
+              "subheading": ""
+            }
+          ],
+          "note": "心愿处理、邀约回应、活动报名、装扮选择及搬家确认，请按当前菜单提示操作。",
+          "introduction": "宠物命令支持分开或连写，例如宠物菜单与宠物 菜单等价。",
+          "paid": false
+        }
+      ]
+    },
+    {
+      "key": "功能",
+      "title": "功能",
+      "sections": [
+        {
+          "title": "游戏资讯",
+          "color": "#3e7476",
+          "items": [
+            {
+              "description": "游戏开服",
+              "usage": "开服 [服务器或体服或体验服]",
+              "tag": "",
+              "subheading": ""
+            },
+            {
+              "description": "游戏新闻",
+              "usage": "剑三新闻｜剑三公告",
+              "tag": "",
+              "subheading": ""
+            },
+            {
+              "description": "更新日志",
+              "usage": "更新公告｜更新｜更新信息｜更新内容 [体服或体验服]",
+              "tag": "",
+              "subheading": ""
+            },
+            {
+              "description": "查看技改",
+              "usage": "技改记录｜技改｜剑三技改",
+              "tag": "",
+              "subheading": ""
+            },
+            {
+              "description": "查看日常",
+              "usage": "日常｜日常查询｜日常任务 [服务器] [偏移天数]",
+              "tag": "",
+              "subheading": ""
+            },
+            {
+              "description": "日常推演",
+              "usage": "日常推演｜日常演算｜预测日常｜活动日历",
+              "tag": "",
+              "subheading": ""
+            },
+            {
+              "description": "每周 PVP 活动时间",
+              "usage": "剑三课程表｜课程表｜剑三周历｜活动周历｜pvp活动",
+              "tag": "",
+              "subheading": ""
+            },
+            {
+              "description": "战场日历",
+              "usage": "战场日历｜战场日常｜战场排表 [战场地图1 战场地图2 …]（支持空格、逗号或顿号分隔）",
+              "tag": "",
+              "subheading": ""
+            },
+            {
+              "description": "马场刷新",
+              "usage": "马场告示｜马场 [服务器]",
+              "tag": "",
+              "subheading": ""
+            },
+            {
+              "description": "今日赤兔记录",
+              "usage": "今日赤兔 [服务器]",
+              "tag": "授权功能",
+              "subheading": ""
+            },
+            {
+              "description": "本周赤兔记录",
+              "usage": "本周赤兔｜赤兔 [服务器]",
+              "tag": "授权功能",
+              "subheading": ""
+            },
+            {
+              "description": "百战BOSS",
+              "usage": "百战",
+              "tag": "授权功能",
+              "subheading": ""
+            },
+            {
+              "description": "名望活动",
+              "usage": "名望｜行侠 [声望名]",
+              "tag": "",
+              "subheading": ""
+            },
+            {
+              "description": "科举题目",
+              "usage": "科举｜科举题目 [题目关键词]",
+              "tag": "",
+              "subheading": ""
+            }
+          ],
+          "note": "",
+          "introduction": "",
+          "paid": false
+        },
+        {
+          "title": "角色信息",
+          "color": "#576e99",
+          "items": [
+            {
+              "description": "绑定角色",
+              "usage": "绑定角色 [服务器] <角色名> [别名]",
+              "tag": "",
+              "subheading": ""
+            },
+            {
+              "description": "设置角色别名",
+              "usage": "设置角色别名｜角色别名 [服务器] <角色名或旧别名> <新别名>",
+              "tag": "",
+              "subheading": ""
+            },
+            {
+              "description": "清除角色别名",
+              "usage": "清除角色别名｜取消角色别名 [服务器] <角色名或别名>",
+              "tag": "",
+              "subheading": ""
+            },
+            {
+              "description": "查看绑定角色",
+              "usage": "我的角色",
+              "tag": "",
+              "subheading": ""
+            },
+            {
+              "description": "同步绑定角色",
+              "usage": "同步绑定角色 [临时凭证]",
+              "tag": "仅群聊，支持OneBot与QQ互通。在另一群领取一次后，各方共用角色、别名和默认设置，解绑也同步。凭证10分钟有效",
+              "subheading": ""
+            },
+            {
+              "description": "切换默认绑定角色",
+              "usage": "切换默认角色｜设置默认角色 [服务器] <角色名或别名>",
+              "tag": "",
+              "subheading": ""
+            },
+            {
+              "description": "解除绑定角色",
+              "usage": "解除绑定｜解除绑定角色｜解绑角色｜解绑 [服务器] <角色名或别名>",
+              "tag": "",
+              "subheading": ""
+            },
+            {
+              "description": "角色信息",
+              "usage": "角色 [服务器] [门派或心法] [角色名、别名或ID]",
+              "tag": "角色 鲸鱼 叶叶 可筛选唐门；省略服务器先查会话绑定服，未命中时分批查各主服；角色 剑胆 鲸鱼 叶叶 只查剑胆琴心",
+              "subheading": ""
+            },
+            {
+              "description": "角色在线",
+              "usage": "在线 [服务器] [角色名或别名]",
+              "tag": "",
+              "subheading": ""
+            },
+            {
+              "description": "装备属性",
+              "usage": "属性｜角色属性｜装分 [服务器] [角色名或别名] [心法 装备类型]",
+              "tag": "",
+              "subheading": ""
+            },
+            {
+              "description": "DPS 模拟",
+              "usage": "dps｜计算器 [服务器] [角色名或别名] [装备项] [模拟循环]",
+              "tag": "装备项可填鲸鱼pve、田螺pve或pve，省略循环时限时10秒选择",
+              "subheading": ""
+            },
+            {
+              "description": "角色战绩",
+              "usage": "战绩 [服务器] [22或33或55] [角色名或别名]",
+              "tag": "",
+              "subheading": ""
+            },
+            {
+              "description": "副本记录",
+              "usage": "副本｜副本记录｜CD [服务器] [角色名或别名]",
+              "tag": "",
+              "subheading": ""
+            },
+            {
+              "description": "副本记录矩阵",
+              "usage": "副本矩阵｜副本汇总｜副本统计 [服务器] [角色1 角色2 …｜全部]",
+              "tag": "直接发送「副本统计」查本人全部绑定角色，@ 用户可查对方全部绑定角色。固定列后自动追加本次查询有记录的其他副本",
+              "subheading": ""
+            },
+            {
+              "description": "添加个人矩阵副本",
+              "usage": "添加矩阵副本｜新增矩阵副本｜添加汇总副本｜新增汇总副本 <副本名>",
+              "tag": "",
+              "subheading": ""
+            },
+            {
+              "description": "删除个人矩阵副本",
+              "usage": "删除矩阵副本｜删除汇总副本 <副本名>",
+              "tag": "",
+              "subheading": ""
+            },
+            {
+              "description": "重置个人矩阵副本",
+              "usage": "重置矩阵副本｜重置汇总副本（默认列保留）",
+              "tag": "",
+              "subheading": ""
+            },
+            {
+              "description": "百战技能",
+              "usage": "百战技能｜精耐 [服务器] [角色名或别名]",
+              "tag": "授权功能",
+              "subheading": ""
+            },
+            {
+              "description": "角色奇遇",
+              "usage": "查询 [奇遇分类] [服务器] [角色名或别名]",
+              "tag": "",
+              "subheading": ""
+            },
+            {
+              "description": "角色资历",
+              "usage": "资历分布 [服务器] [角色名或别名] [视图1至9]",
+              "tag": "授权功能",
+              "subheading": ""
+            },
+            {
+              "description": "烟花记录",
+              "usage": "烟花 [服务器] <角色名或别名>",
+              "tag": "授权功能",
+              "subheading": ""
+            },
+            {
+              "description": "聊天记录",
+              "usage": "聊天记录｜聊天｜发言 [服务器] [角色名或别名]",
+              "tag": "授权功能",
+              "subheading": ""
+            },
+            {
+              "description": "角色名片",
+              "usage": "名片秀｜名片｜QQ秀 [服务器] [角色名或别名]",
+              "tag": "",
+              "subheading": ""
+            },
+            {
+              "description": "名片魔术",
+              "usage": "名片魔术 [动态] [服务器] [角色名或别名]",
+              "tag": "授权功能",
+              "subheading": ""
+            },
+            {
+              "description": "角色全部名片",
+              "usage": "超级秀｜全部名片｜历史名片 [服务器] [角色名或别名]",
+              "tag": "授权功能",
+              "subheading": ""
+            },
+            {
+              "description": "随机名片",
+              "usage": "随机秀｜随机名片 [服务器] [门派或心法] [体型]",
+              "tag": "授权功能",
+              "subheading": ""
+            },
+            {
+              "description": "擦边名片",
+              "usage": "擦边秀｜擦擦秀｜来张色图 [成男或成女]",
+              "tag": "授权功能",
+              "subheading": ""
+            }
+          ],
+          "note": "省略角色名需已有可用绑定；奇遇分类支持绝世、普通、宠物、全部及未触发分类。",
+          "introduction": "",
+          "paid": false
+        },
+        {
+          "title": "装备攻略",
+          "color": "#697949",
+          "items": [
+            {
+              "description": "装备查询",
+              "usage": "装备｜装备详情｜查装备 <装备名或筛选条件>",
+              "tag": "",
+              "subheading": ""
+            },
+            {
+              "description": "五彩石查询",
+              "usage": "五彩石 [属性名或名称 …] [等级=1～6] [页码=N]",
+              "tag": "每页10种",
+              "subheading": ""
+            },
+            {
+              "description": "配装推荐",
+              "usage": "配装 [PVE或PVP] <门派或心法>",
+              "tag": "",
+              "subheading": ""
+            },
+            {
+              "description": "副本小药",
+              "usage": "小药｜小药推荐 [门派或心法]",
+              "tag": "",
+              "subheading": ""
+            },
+            {
+              "description": "宏推荐",
+              "usage": "宏 <门派或心法>",
+              "tag": "",
+              "subheading": ""
+            },
+            {
+              "description": "门派攻略",
+              "usage": "白皮书 [PVE或PVP] <门派或心法>",
+              "tag": "",
+              "subheading": ""
+            },
+            {
+              "description": "门派奇穴",
+              "usage": "奇穴 <心法或别名>",
+              "tag": "",
+              "subheading": ""
+            },
+            {
+              "description": "门派技能",
+              "usage": "技能｜技能详情 <心法或别名>",
+              "tag": "",
+              "subheading": ""
+            },
+            {
+              "description": "门派阵眼",
+              "usage": "阵眼｜阵眼详情 <心法或别名>",
+              "tag": "",
+              "subheading": ""
+            },
+            {
+              "description": "技能加速阈值",
+              "usage": "急速阈值｜加速阈值｜急速｜加速 <技能CD秒数>",
+              "tag": "",
+              "subheading": ""
+            },
+            {
+              "description": "奇遇攻略",
+              "usage": "奇遇攻略｜前置｜奇遇条件｜攻略 <奇遇名>",
+              "tag": "",
+              "subheading": ""
+            },
+            {
+              "description": "成就攻略与完成情况",
+              "usage": "成就百科｜成就｜成就查询 [<服务器> <角色名>|[角色名]] <成就名称或ID>",
+              "tag": "默认本人，支持艾特",
+              "subheading": ""
+            }
+          ],
+          "note": "",
+          "introduction": "",
+          "paid": false
+        },
+        {
+          "title": "交易物价",
+          "color": "#947036",
+          "items": [
+            {
+              "description": "外观物价",
+              "usage": "物价 <外观名>",
+              "tag": "",
+              "subheading": ""
+            },
+            {
+              "description": "添加外观别名",
+              "usage": "提交外观别名 <标准名称> <别名>",
+              "tag": "",
+              "subheading": ""
+            },
+            {
+              "description": "外观分析",
+              "usage": "外观｜外观分析｜分析外观｜外观识别｜识别外观",
+              "tag": "授权功能；附图或回复带图消息，也可在 30 秒内补图",
+              "subheading": ""
+            },
+            {
+              "description": "游戏物价",
+              "usage": "交易行 [服务器] <物品名> [物品ID] [分析]",
+              "tag": "默认规则识别；加分析等待模型",
+              "subheading": ""
+            },
+            {
+              "description": "游戏金价",
+              "usage": "金价 [服务器] [换算值]",
+              "tag": "100元买金、1砖卖金；纯数字按人民币，卖金扣2%",
+              "subheading": ""
+            },
+            {
+              "description": "币种换算",
+              "usage": "换算 <原币种> [目标币种] [服务器] 值",
+              "tag": "剑三金、美元、日元、人民币、韩元、英镑；默认人民币；支持换算金、换算美元等缩写",
+              "subheading": ""
+            },
+            {
+              "description": "稀有掉落",
+              "usage": "掉落 [服务器] <物品名>",
+              "tag": "",
+              "subheading": ""
+            },
+            {
+              "description": "全服稀有掉落",
+              "usage": "全服掉落｜掉落全服 <物品名>",
+              "tag": "",
+              "subheading": ""
+            },
+            {
+              "description": "万宝楼角色概览",
+              "usage": "万宝楼 <商品编号>",
+              "tag": "授权功能",
+              "subheading": ""
+            },
+            {
+              "description": "万宝楼角色搜索",
+              "usage": "万宝楼搜索 [条件=值 ...]",
+              "tag": "授权功能",
+              "subheading": ""
+            },
+            {
+              "description": "道具成本预估",
+              "usage": "成本｜成本预测 [服务器] [技艺等级] <制品名> [数量]",
+              "tag": "技艺等级0至50，默认50；数量默认1",
+              "subheading": ""
+            }
+          ],
+          "note": "",
+          "introduction": "",
+          "paid": false
+        },
+        {
+          "title": "阵营竞技",
+          "color": "#9c584e",
+          "items": [
+            {
+              "description": "阵营沙盘",
+              "usage": "沙盘 [服务器]",
+              "tag": "",
+              "subheading": ""
+            },
+            {
+              "description": "阵营帮战",
+              "usage": "帮战｜帮战查询｜查询帮战 [服务器] [帮会名]",
+              "tag": "",
+              "subheading": ""
+            },
+            {
+              "description": "阵营拍卖",
+              "usage": "阵营拍卖 [服务器] [页码或物品名]",
+              "tag": "授权功能；每页最多两组",
+              "subheading": ""
+            },
+            {
+              "description": "的卢拍卖",
+              "usage": "的卢拍卖｜的卢 [服务器]",
+              "tag": "授权功能",
+              "subheading": ""
+            },
+            {
+              "description": "的卢记录",
+              "usage": "的卢记录｜历史的卢拍卖｜历史的卢 [服务器]",
+              "tag": "授权功能",
+              "subheading": ""
+            }
+          ],
+          "note": "",
+          "introduction": "",
+          "paid": false
+        },
+        {
+          "title": "排行榜单",
+          "color": "#75649a",
+          "items": [
+            {
+              "description": "捕快荣誉榜",
+              "usage": "捕快榜 [服务器或全服]",
+              "tag": "",
+              "subheading": ""
+            },
+            {
+              "description": "江湖浪客榜",
+              "usage": "浪客榜 [服务器或全服]",
+              "tag": "",
+              "subheading": ""
+            },
+            {
+              "description": "决斗挑战榜",
+              "usage": "决斗榜 [服务器或全服]",
+              "tag": "",
+              "subheading": ""
+            },
+            {
+              "description": "名剑大会排行榜",
+              "usage": "名剑排行 [22或33或55]",
+              "tag": "",
+              "subheading": ""
+            },
+            {
+              "description": "名剑大会统计",
+              "usage": "名剑统计 [22或33或55]",
+              "tag": "默认33，比赛模式仅影响前1000分布图",
+              "subheading": ""
+            },
+            {
+              "description": "帮会战功排行榜",
+              "usage": "本周战功榜｜战功榜｜上周战功榜｜赛季战功榜 [服务器]",
+              "tag": "",
+              "subheading": ""
+            },
+            {
+              "description": "试炼之地排行榜",
+              "usage": "试炼｜试炼之地｜试炼榜｜试炼排行 [服务器或全服] <心法或别名>",
+              "tag": "",
+              "subheading": ""
+            },
+            {
+              "description": "个人资历排行榜",
+              "usage": "资历排行 [服务器或全服] [门派]",
+              "tag": "",
+              "subheading": ""
+            },
+            {
+              "description": "个人战阶排行榜",
+              "usage": "战阶排行｜战阶｜战阶榜 [服务器]",
+              "tag": "",
+              "subheading": ""
+            },
+            {
+              "description": "个人名士排行榜",
+              "usage": "名士排行 [服务器]",
+              "tag": "",
+              "subheading": ""
+            },
+            {
+              "description": "个人老江湖排行榜",
+              "usage": "老江湖排行 [服务器]",
+              "tag": "",
+              "subheading": ""
+            },
+            {
+              "description": "个人兵甲藏家排行榜",
+              "usage": "兵甲藏家排行 [服务器]",
+              "tag": "",
+              "subheading": ""
+            },
+            {
+              "description": "个人名师排行榜",
+              "usage": "名师排行 [服务器]",
+              "tag": "",
+              "subheading": ""
+            }
+          ],
+          "note": "捕快榜、浪客榜、决斗榜省略服务器使用群绑定服，全服无需绑定；捕快、浪客全服按分值汇总前50条；决斗公开与私密合并，按金额取前50条并标明类型。",
+          "introduction": "",
+          "paid": false
+        },
+        {
+          "title": "招募社交",
+          "color": "#987087",
+          "items": [
+            {
+              "description": "副本招募",
+              "usage": "招募 [服务器] [关键词]",
+              "tag": "",
+              "subheading": ""
+            },
+            {
+              "description": "师徒列表",
+              "usage": "师父列表｜找师父｜徒弟列表｜找徒弟 [服务器] [关键词]",
+              "tag": "",
+              "subheading": ""
+            },
+            {
+              "description": "门派社群查询",
+              "usage": "门派群 [服务器] [门派别名] [页码]",
+              "tag": "",
+              "subheading": ""
+            },
+            {
+              "description": "交易社群查询",
+              "usage": "交易群 [服务器] [页码]",
+              "tag": "",
+              "subheading": ""
+            },
+            {
+              "description": "同城社群查询",
+              "usage": "club｜club群 <省份或城市> [页码]",
+              "tag": "",
+              "subheading": ""
+            },
+            {
+              "description": "游戏社群通用查询",
+              "usage": "剑三社群 [群类型] [对应参数] [页码]",
+              "tag": "",
+              "subheading": ""
+            },
+            {
+              "description": "游戏社群分享",
+              "usage": "提交社群｜补充社群 [群类型] [对应资料] [群号]",
+              "tag": "",
+              "subheading": ""
+            }
+          ],
+          "note": "提交资料因群类型而异，缺少资料时按提示补充，提交后等待审核。",
+          "introduction": "",
+          "paid": false
+        },
+        {
+          "title": "娱乐功能",
+          "color": "#a06b4b",
+          "items": [
+            {
+              "description": "生涯鉴定",
+              "usage": "鉴定｜生涯鉴定｜剑三生涯 [服务器] [角色名或别名]",
+              "tag": "授权功能；省略参数使用默认绑定角色",
+              "subheading": ""
+            },
+            {
+              "description": "签到",
+              "usage": "签到",
+              "tag": "",
+              "subheading": ""
+            },
+            {
+              "description": "解卦",
+              "usage": "解卦",
+              "tag": "先签到",
+              "subheading": ""
+            },
+            {
+              "description": "算卦",
+              "usage": "算卦 <问题>",
+              "tag": "消耗 Agent 额度",
+              "subheading": ""
+            },
+            {
+              "description": "AI同人文",
+              "usage": "同人文 <角色名...>",
+              "tag": "消耗 Agent 额度",
+              "subheading": ""
+            },
+            {
+              "description": "跨火盆",
+              "usage": "火盆｜跨火盆｜瘟神",
+              "tag": "",
+              "subheading": ""
+            },
+            {
+              "description": "随机骰子",
+              "usage": "骰子 <数字区间或候选项> [更多候选项]",
+              "tag": "",
+              "subheading": ""
+            },
+            {
+              "description": "吃喝玩乐",
+              "usage": "吃什么｜玩什么｜喝什么",
+              "tag": "",
+              "subheading": ""
+            },
+            {
+              "description": "剑三黄历",
+              "usage": "剑三黄历｜黄历 [角色名]",
+              "tag": "",
+              "subheading": ""
+            },
+            {
+              "description": "模拟黑本",
+              "usage": "黑本 [难度] [副本名]",
+              "tag": "",
+              "subheading": ""
+            },
+            {
+              "description": "试炼模拟",
+              "usage": "试炼模拟｜翻牌 [层数序列]",
+              "tag": "授权功能；默认 123，每位 1～5，最多 10 位",
+              "subheading": ""
+            },
+            {
+              "description": "剑三骚话",
+              "usage": "骚话 [分类或关键词]",
+              "tag": "支持彩虹屁、毒鸡汤、朋友圈",
+              "subheading": ""
+            },
+            {
+              "description": "悲喜报",
+              "usage": "喜报｜悲报 <内容>",
+              "tag": "",
+              "subheading": ""
+            },
+            {
+              "description": "剑三奖状",
+              "usage": "奖状 <角色名>",
+              "tag": "",
+              "subheading": ""
+            },
+            {
+              "description": "水墨圈圈",
+              "usage": "水墨圈圈 [题词] [@用户]",
+              "tag": "",
+              "subheading": ""
+            },
+            {
+              "description": "门派表情包",
+              "usage": "门派表情｜表情包 [门派或心法]",
+              "tag": "",
+              "subheading": ""
+            },
+            {
+              "description": "门派通知书",
+              "usage": "通知书｜录取通知书 [门派] [服务器] <角色名>",
+              "tag": "",
+              "subheading": ""
+            },
+            {
+              "description": "授权名片生成",
+              "usage": "名片生图授权",
+              "tag": "群管理确认",
+              "subheading": ""
+            },
+            {
+              "description": "名片生图列表",
+              "usage": "名片生图",
+              "tag": "",
+              "subheading": ""
+            }
+          ],
+          "note": "",
+          "introduction": "",
+          "paid": false
+        },
+        {
+          "title": "实用工具",
+          "color": "#587686",
+          "items": [
+            {
+              "description": "剑三数据分析",
+              "usage": "jcl分析 [文件名.jcl|群文件相对路径]",
+              "tag": "引用或附带一个JCL文件，按Boss生成图片报告",
+              "subheading": ""
+            },
+            {
+              "description": "查询微博",
+              "usage": "微博查询 <博主>",
+              "tag": "",
+              "subheading": ""
+            },
+            {
+              "description": "每日新闻",
+              "usage": "每日新闻｜每天60s｜60s新闻｜每日早报｜新闻60s",
+              "tag": "",
+              "subheading": ""
+            },
+            {
+              "description": "显卡行情",
+              "usage": "显卡日报｜显卡大盘",
+              "tag": "查看大盘指数与硬件人民币报价",
+              "subheading": ""
+            },
+            {
+              "description": "免费游戏",
+              "usage": "EPIC白嫖｜epic免费｜喜加一",
+              "tag": "",
+              "subheading": ""
+            },
+            {
+              "description": "AI图片鉴定",
+              "usage": "ai鉴定｜ai鉴别",
+              "tag": "授权功能；附带或引用一张图片，检查 OpenAI 来源信号",
+              "subheading": ""
+            },
+            {
+              "description": "来源鉴定",
+              "usage": "来源鉴定",
+              "tag": "附带或引用一张图片，验证隐藏水印",
+              "subheading": ""
+            },
+            {
+              "description": "拼豆图纸",
+              "usage": "拼豆 [长边格数] [颜色上限] [自动或保留] [预览图]",
+              "tag": "附带或引用图片",
+              "subheading": ""
+            },
+            {
+              "description": "吃瓜总结",
+              "usage": "吃瓜 <帖子ID或贴吧链接>",
+              "tag": "",
+              "subheading": ""
+            },
+            {
+              "description": "骗子检查",
+              "usage": "骗子｜骗子查询｜检查｜查人 <QQ号或关键词>",
+              "tag": "",
+              "subheading": ""
+            },
+            {
+              "description": "剑三工具",
+              "usage": "剑三工具｜剑三友链｜三方工具",
+              "tag": "",
+              "subheading": ""
+            },
+            {
+              "description": "剑三活动记录",
+              "usage": "活动记录",
+              "tag": "",
+              "subheading": ""
+            },
+            {
+              "description": "活动打卡",
+              "usage": "打卡 <任务名或活动编号> [服务器] [角色名或别名]",
+              "tag": "",
+              "subheading": ""
+            },
+            {
+              "description": "取消活动打卡",
+              "usage": "取消打卡 <任务名或活动编号> [服务器] [角色名或别名]",
+              "tag": "",
+              "subheading": ""
+            },
+            {
+              "description": "活动补卡",
+              "usage": "补卡 [角色名或别名] <任务名或活动编号> <周N或周X-周Y或次数>",
+              "tag": "",
+              "subheading": ""
+            },
+            {
+              "description": "打卡统计",
+              "usage": "打卡统计｜打卡概览 [服务器] [角色名或别名]",
+              "tag": "",
+              "subheading": ""
+            },
+            {
+              "description": "添加群个人笔记",
+              "usage": "笔记 <内容或附图>",
+              "tag": "",
+              "subheading": ""
+            },
+            {
+              "description": "查看个人笔记",
+              "usage": "查询笔记｜查看笔记｜我的笔记",
+              "tag": "",
+              "subheading": ""
+            },
+            {
+              "description": "查看笔记详情",
+              "usage": "笔记详情 <固定序号>",
+              "tag": "",
+              "subheading": ""
+            },
+            {
+              "description": "删除笔记",
+              "usage": "删除笔记 <固定序号>",
+              "tag": "按提示确认",
+              "subheading": ""
+            },
+            {
+              "description": "机器人反馈",
+              "usage": "群反馈 <问题描述或附图>",
+              "tag": "",
+              "subheading": ""
+            },
+            {
+              "description": "查看反馈群",
+              "usage": "反馈群｜交流群",
+              "tag": "",
+              "subheading": ""
+            },
+            {
+              "description": "命令智能解析",
+              "usage": "@机器人 <查询或聊天需求>",
+              "tag": "消耗 Agent 额度",
+              "subheading": ""
+            },
+            {
+              "description": "支持开发者",
+              "usage": "请喝奶茶｜捐款｜请机器人喝奶茶｜支持机器人",
+              "tag": "",
+              "subheading": ""
+            },
+            {
+              "description": "感谢名单",
+              "usage": "感谢名单｜赞助名单｜赞助人",
+              "tag": "群聊 / 私聊 · 完整命令",
+              "subheading": ""
+            }
+          ],
+          "note": "打卡仅限本人绑定角色，省略角色使用默认绑定；自然语言入口请真实 @ 机器人。",
+          "introduction": "",
+          "paid": false
+        }
+      ]
+    },
+    {
+      "key": "开团",
+      "title": "开团",
+      "sections": [
+        {
+          "title": "副本开团",
+          "color": "#517d70",
+          "items": [
+            {
+              "description": "团队列表",
+              "usage": "团队列表",
+              "tag": "",
+              "subheading": "开团与报名"
+            },
+            {
+              "description": "开团日历",
+              "usage": "开团日历",
+              "tag": "周日历一览本周自己发起或报名的团队",
+              "subheading": ""
+            },
+            {
+              "description": "查看团队信息",
+              "usage": "团队信息｜查看团队｜开团信息｜我的团队 [团队编号]",
+              "tag": "本群报名中团队唯一时显示详情，多个时列出",
+              "subheading": ""
+            },
+            {
+              "description": "副本开团",
+              "usage": "开团 [副本规格或标题] [班次] [报名截止时间]",
+              "tag": "省略副本时创建 25 人副本待定团队",
+              "subheading": ""
+            },
+            {
+              "description": "班次时间简写",
+              "usage": "开团 25普通 晚一车 周五20:00",
+              "tag": "截止时停报，满24小时关团；省略时间持续开放",
+              "subheading": ""
+            },
+            {
+              "description": "显式指定参数",
+              "usage": "开团 截止=明天 20:00 25普通 班次=晚一车 服务器=剑胆",
+              "tag": "班次=、截止=、服务器=可放任意位置并与简写混用",
+              "subheading": ""
+            },
+            {
+              "description": "报名",
+              "usage": "报名 [团队编号] [角色名或别名] [身份或心法]",
+              "tag": "例：报名 王二喵 喵t。报名及代报名成功后，已有该难度副本 CD 的角色会收到进度提示",
+              "subheading": ""
+            },
+            {
+              "description": "代报名",
+              "usage": "代报名 [团队编号] [区服] <角色名> <身份或心法>",
+              "tag": "真实@用户时可使用该用户的角色别名",
+              "subheading": ""
+            },
+            {
+              "description": "取消报名",
+              "usage": "取消报名 [团队编号] [角色名]",
+              "tag": "",
+              "subheading": ""
+            },
+            {
+              "description": "开启跨群报名",
+              "usage": "开启跨群报名 [本群团号]",
+              "tag": "团长或群管理开启后，可转发「团队信息 k128」「报名 k128 鲸鱼」；代报名和取消本人报名也可用公共号",
+              "subheading": ""
+            },
+            {
+              "description": "关闭跨群报名",
+              "usage": "关闭跨群报名 [本群团号]",
+              "tag": "停止外群查看和报名，保留已有名单；重开沿用原公共号",
+              "subheading": ""
+            },
+            {
+              "description": "预留位置",
+              "usage": "占坑 [团队编号] <数量身份> [数量身份...]",
+              "tag": "示例：占坑 3t 5n 5老板 12d；占坑 10内 10外；兼容老板 5",
+              "subheading": "占坑与释放"
+            },
+            {
+              "description": "取消预留",
+              "usage": "取消占坑 [团队编号] <身份> [数量]",
+              "tag": "支持2内 3外；省略数量释放该类全部占坑，输出包含内外功",
+              "subheading": ""
+            },
+            {
+              "description": "个人填表模板",
+              "usage": "开团模板｜在线模板",
+              "tag": "重复调用返回同一份，可编辑和复制",
+              "subheading": "在线排表"
+            },
+            {
+              "description": "查看排表链接",
+              "usage": "开团文档 [团队编号]",
+              "tag": "",
+              "subheading": ""
+            },
+            {
+              "description": "主动同步排表",
+              "usage": "同步文档｜同步开团文档 [团队编号]",
+              "tag": "后台执行后反馈；省略编号使用群默认文档",
+              "subheading": ""
+            },
+            {
+              "description": "查看自动文档设置",
+              "usage": "文档设置",
+              "tag": "",
+              "subheading": ""
+            },
+            {
+              "description": "启停自动文档",
+              "usage": "开启自动文档｜关闭自动文档",
+              "tag": "群管理；同时控制生成与同步",
+              "subheading": ""
+            },
+            {
+              "description": "启停自动生成",
+              "usage": "开启自动生成文档｜关闭自动生成文档",
+              "tag": "群管理；已有文件和绑定保留",
+              "subheading": ""
+            },
+            {
+              "description": "启停自动同步",
+              "usage": "开启自动同步文档｜关闭自动同步文档",
+              "tag": "群管理；关闭后仍可主动同步",
+              "subheading": ""
+            },
+            {
+              "description": "设置群默认文档",
+              "usage": "绑定文档｜绑定开团文档｜绑定群开团文档 <链接>",
+              "tag": "本群开团人；只影响后续开团",
+              "subheading": ""
+            },
+            {
+              "description": "修改本次文档",
+              "usage": "绑定本次开团文档 <团队编号> <链接>",
+              "tag": "当前团长；仅改变指定团队",
+              "subheading": ""
+            },
+            {
+              "description": "确认已有内容处理",
+              "usage": "确认开团文档 <申请编号> <覆盖或同步或取消>",
+              "tag": "",
+              "subheading": ""
+            },
+            {
+              "description": "取消默认绑定",
+              "usage": "取消绑定文档｜解绑开团文档",
+              "tag": "已有团队继续同步原文件",
+              "subheading": ""
+            },
+            {
+              "description": "补建团队文档",
+              "usage": "创建开团文档 [团队编号]",
+              "tag": "用于未关联文档的团队",
+              "subheading": ""
+            },
+            {
+              "description": "接入已有团队",
+              "usage": "接入开团文档 <团队编号> 日期=<日期> [班次=名称]",
+              "tag": "需已有绑定文档",
+              "subheading": ""
+            },
+            {
+              "description": "查看管理变更",
+              "usage": "文档变更 <团队编号>",
+              "tag": "当前团长审核",
+              "subheading": ""
+            },
+            {
+              "description": "处理管理变更",
+              "usage": "确认文档变更｜拒绝文档变更 <申请编号>",
+              "tag": "",
+              "subheading": ""
+            },
+            {
+              "description": "调整报名人身份",
+              "usage": "调整报名 [团队编号] <角色名> <身份>",
+              "tag": "团队管理",
+              "subheading": "团队管理"
+            },
+            {
+              "description": "移除报名人",
+              "usage": "移除报名 [团队编号] <角色名>",
+              "tag": "团队管理",
+              "subheading": ""
+            },
+            {
+              "description": "修改团队信息",
+              "usage": "修改团队 [团队编号] <副本或标题或截止或日期或班次或区服> <新值>",
+              "tag": "团队管理",
+              "subheading": ""
+            },
+            {
+              "description": "设置团队人数",
+              "usage": "设置名额 [团队编号] 总数=<人数> [四类名额]",
+              "tag": "团队管理",
+              "subheading": ""
+            },
+            {
+              "description": "关闭报名",
+              "usage": "关闭报名 [团队编号]",
+              "tag": "团队管理",
+              "subheading": ""
+            },
+            {
+              "description": "恢复报名",
+              "usage": "恢复报名 <团队编号>",
+              "tag": "如恢复报名 8；团长或本群管理员可用原编号重开归档团，保留名单及原排表；解散团不可恢复",
+              "subheading": ""
+            },
+            {
+              "description": "立即结束报名",
+              "usage": "结束报名 [团队编号]",
+              "tag": "团长或群管理；状态关闭、截止改为当前时间",
+              "subheading": ""
+            },
+            {
+              "description": "转让团长",
+              "usage": "转让团长 [团队编号] <角色名>",
+              "tag": "团队管理",
+              "subheading": ""
+            },
+            {
+              "description": "解散团队",
+              "usage": "解散 [团队编号]",
+              "tag": "团队管理 · 本人 2 分钟内确认，解散后无法恢复",
+              "subheading": ""
+            }
+          ],
+          "note": "支持跨服；截止支持周五20:00、明天 20:00及完整日期时间，纯时刻指北京时间当天，已过需补充日期。未指定截止时持续开放报名；到截止停止新增，满24小时自动关团。排表日期取截止日，无截止时取建团日；取消截止恢复无截止，手动关闭的团队需显式恢复报名。25英雄、英雄、25普通、普通指对应难度的赛季主流本；pt/PT、yx/YX、tz/TZ分别指25人普通、英雄、挑战主流本。也可填副本名或难度与别名拼接（如25英雄县城）。报名省略角色使用默认绑定角色；心法支持鲸鱼、喵t等别名，资料不足时按提示补充身份。基础团队命令省略编号时选择本群唯一报名中团队，多个时需指定编号，没有时提示暂无报名中团队；查看多个团队时列出候选。恢复报名必须指定编号，归档团的过期或旧系统默认截止自动清空；普通未归档团须先修改已过期截止。占坑计入人数与身份名额，报名、代报名和在线文档替换均会优先消耗匹配的占坑（内外功输出占坑按心法匹配）。默认无群文档时后台生成并补发链接；按日期分工作表，同日班次追加。自动名单同步处理报名中且已关联文档的团队，每10分钟检查，Bot操作立即排队；已截止发布状态，关闭后处理归档，管理变更由团长审核。归档团重开后沿用原排表位置，自动同步关闭时可发送“同步文档 团队编号”。身份：老板、坦克（t）、奶妈、输出。团队管理需团长或群管理权限；四类名额须同时提供且合计等于总数。",
+          "introduction": "",
+          "paid": false
+        }
+      ]
+    },
+    {
+      "key": "订阅",
+      "title": "推送订阅",
+      "sections": [
+        {
+          "title": "默认推送",
+          "color": "#6f7194",
+          "items": [
+            {
+              "description": "查看默认推送",
+              "usage": "默认推送",
+              "tag": "",
+              "subheading": ""
+            },
+            {
+              "description": "开启地震播报",
+              "usage": "开启地震播报",
+              "tag": "群管理",
+              "subheading": ""
+            },
+            {
+              "description": "关闭地震播报",
+              "usage": "关闭地震播报",
+              "tag": "群管理",
+              "subheading": ""
+            }
+          ],
+          "note": "归属日常插件。地震播报默认关闭，开启后无需绑定剑三服务器；QQ 需主动消息授权。",
+          "introduction": "",
+          "paid": false
+        },
+        {
+          "title": "推送订阅",
+          "color": "#6f7194",
+          "items": [
+            {
+              "description": "查看剑三订阅",
+              "usage": "订阅｜剑三订阅",
+              "tag": "",
+              "subheading": ""
+            },
+            {
+              "description": "开启剑三订阅",
+              "usage": "订阅 <类型>",
+              "tag": "群管理",
+              "subheading": ""
+            },
+            {
+              "description": "关闭剑三订阅",
+              "usage": "关闭订阅 <类型>",
+              "tag": "群管理",
+              "subheading": ""
+            },
+            {
+              "description": "一键订阅所有",
+              "usage": "一键订阅 剑三",
+              "tag": "群管理",
+              "subheading": ""
+            },
+            {
+              "description": "设置个性化模板",
+              "usage": "设置订阅模板 <类型> <正文>",
+              "tag": "群管理",
+              "subheading": ""
+            },
+            {
+              "description": "日常订阅格式",
+              "usage": "设置订阅模板 日常 图片|文本",
+              "tag": "群管理",
+              "subheading": ""
+            },
+            {
+              "description": "日常默认格式",
+              "usage": "更新群参数 日常显示格式 图片|文本",
+              "tag": "群管理",
+              "subheading": ""
+            },
+            {
+              "description": "重置订阅模板",
+              "usage": "重置订阅模板 <类型>",
+              "tag": "群管理",
+              "subheading": ""
+            },
+            {
+              "description": "查看订阅模板",
+              "usage": "查看订阅模板 <类型>",
+              "tag": "群管理",
+              "subheading": ""
+            },
+            {
+              "description": "查看微博订阅",
+              "usage": "微博订阅",
+              "tag": "",
+              "subheading": ""
+            },
+            {
+              "description": "开启微博订阅",
+              "usage": "开启微博订阅 <博主或UID>",
+              "tag": "群管理",
+              "subheading": ""
+            },
+            {
+              "description": "关闭微博订阅",
+              "usage": "关闭微博订阅 <博主或UID>",
+              "tag": "群管理",
+              "subheading": ""
+            },
+            {
+              "description": "一键订阅微博",
+              "usage": "一键订阅 微博",
+              "tag": "官博、咸鱼、副T · 群管理",
+              "subheading": ""
+            }
+          ],
+          "note": "剑三类型：开服、维护、新闻、公告、更新、日常。发送「剑三订阅」查看当前会话全部可用类型。日常每天北京时间 08:00 推送，开服和维护需绑定服务器。",
+          "introduction": "",
+          "paid": false
+        }
+      ]
+    },
+    {
+      "key": "高级授权",
+      "title": "高级授权",
+      "sections": [
+        {
+          "title": "付费订阅",
+          "color": "#805e44",
+          "items": [
+            {
+              "description": "查看可选方案",
+              "usage": "开启高级订阅",
+              "tag": "",
+              "subheading": ""
+            },
+            {
+              "description": "开通或续费",
+              "usage": "开启高级订阅 <方案>｜订阅续费 <方案>",
+              "tag": "例如：开启高级订阅 30天",
+              "subheading": ""
+            },
+            {
+              "description": "查看剩余时长",
+              "usage": "群订阅状态",
+              "tag": "",
+              "subheading": ""
+            },
+            {
+              "description": "查看我的订单",
+              "usage": "我的订单｜订阅订单 <订单号>",
+              "tag": "仅查看本人在本群的订单",
+              "subheading": ""
+            }
+          ],
+          "note": "公开群可按方案下单，用支付宝扫描订单二维码进入收银台付款。",
+          "introduction": "",
+          "paid": true
+        },
+        {
+          "title": "群邀请福利",
+          "color": "#537a62",
+          "items": [
+            {
+              "description": "获取本群邀请码",
+              "usage": "群邀请码",
+              "tag": "邀请群发送，再将邀请码交给受邀群",
+              "subheading": ""
+            },
+            {
+              "description": "绑定邀请群",
+              "usage": "邀请码 <邀请码>",
+              "tag": "受邀群发送；每个受邀群只能绑定一次",
+              "subheading": ""
+            }
+          ],
+          "note": "受邀公开群须满 30 人，绑定剑三区服并订阅至少一项剑三或微博推送。官 Q 群还需开启主动发言和免艾特。双方均无需购买套餐。",
+          "introduction": "",
+          "paid": true
+        },
+        {
+          "title": "群功能授权",
+          "color": "#805e44",
+          "items": [
+            {
+              "description": "查看授权方式",
+              "usage": "配置引导 高级授权",
+              "tag": "",
+              "subheading": ""
+            },
+            {
+              "description": "兑换暗号",
+              "usage": "暗号 <暗号>",
+              "tag": "在需要授权的群内发送",
+              "subheading": ""
+            }
+          ],
+          "note": "公开群在本群兑换暗号、配置自有剑三高级令牌或开通付费订阅，任选一种即可使用全部标有「授权功能」的命令。",
+          "introduction": "",
+          "paid": false
+        },
+        {
+          "title": "自有剑三令牌",
+          "color": "#417979",
+          "items": [
+            {
+              "description": "获取本群 ID",
+              "usage": "群参数 群ID",
+              "tag": "在群内发送",
+              "subheading": ""
+            },
+            {
+              "description": "配置群令牌",
+              "usage": "更新群配置 <群ID> 剑三高级令牌 <Token>",
+              "tag": "私聊机器人发送，令牌请勿发到群里",
+              "subheading": ""
+            }
+          ],
+          "note": "",
+          "introduction": "",
+          "paid": false
+        }
+      ]
+    }
+  ],
+  "personal": [
+    {
+      "key": "个人管理",
+      "title": "个人管理",
+      "sections": [
+        {
+          "title": "个人配置",
+          "color": "#805e44",
+          "items": [
+            {
+              "description": "配置引导",
+              "usage": "个人引导",
+              "tag": "",
+              "subheading": ""
+            },
+            {
+              "description": "查看个人配置",
+              "usage": "个人主页",
+              "tag": "",
+              "subheading": ""
+            },
+            {
+              "description": "查看个人参数",
+              "usage": "个人配置｜个人参数",
+              "tag": "",
+              "subheading": ""
+            },
+            {
+              "description": "修改个人参数",
+              "usage": "更新个人参数 <参数名> <值>",
+              "tag": "",
+              "subheading": ""
+            },
+            {
+              "description": "启停个人服务",
+              "usage": "开启个人服务｜关闭个人服务",
+              "tag": "",
+              "subheading": ""
+            },
+            {
+              "description": "绑定服务器",
+              "usage": "绑定 <服务器名>",
+              "tag": "",
+              "subheading": ""
+            },
+            {
+              "description": "设置高级令牌",
+              "usage": "更新个人参数 剑三高级令牌 <令牌>",
+              "tag": "",
+              "subheading": ""
+            },
+            {
+              "description": "启停插件",
+              "usage": "开启插件｜关闭插件 <插件编码>",
+              "tag": "",
+              "subheading": ""
+            },
+            {
+              "description": "查看禁用命令",
+              "usage": "禁用命令列表",
+              "tag": "",
+              "subheading": ""
+            },
+            {
+              "description": "禁用业务命令",
+              "usage": "禁用命令 <命令词>",
+              "tag": "",
+              "subheading": ""
+            },
+            {
+              "description": "解除禁用命令",
+              "usage": "解除禁用命令 <命令词>",
+              "tag": "",
+              "subheading": ""
+            }
+          ],
+          "note": "配置仅作用于当前个人机器人；关闭个人服务后仍可查看使用说明及重新开启服务。",
+          "introduction": "",
+          "paid": false
+        },
+        {
+          "title": "伙伴设置",
+          "color": "#6a617f",
+          "items": [
+            {
+              "description": "查看伙伴设置",
+              "usage": "伙伴设置｜伙伴状态｜主动联系设置",
+              "tag": "",
+              "subheading": ""
+            },
+            {
+              "description": "设置伙伴昵称",
+              "usage": "设置昵称 <昵称>",
+              "tag": "",
+              "subheading": ""
+            },
+            {
+              "description": "设置对你的称呼",
+              "usage": "设置我的称呼 <称呼>",
+              "tag": "",
+              "subheading": ""
+            },
+            {
+              "description": "设置伙伴性格",
+              "usage": "设置性格 <性格>",
+              "tag": "",
+              "subheading": ""
+            },
+            {
+              "description": "恢复默认昵称",
+              "usage": "重置昵称",
+              "tag": "",
+              "subheading": ""
+            },
+            {
+              "description": "恢复默认称呼",
+              "usage": "重置我的称呼",
+              "tag": "",
+              "subheading": ""
+            },
+            {
+              "description": "恢复默认性格",
+              "usage": "重置性格",
+              "tag": "",
+              "subheading": ""
+            },
+            {
+              "description": "伙伴聊天开关",
+              "usage": "更新个人参数 伙伴聊天 <开启或关闭>",
+              "tag": "",
+              "subheading": ""
+            },
+            {
+              "description": "智能助手开关",
+              "usage": "更新个人参数 智能助手 <开启或关闭>",
+              "tag": "",
+              "subheading": ""
+            }
+          ],
+          "note": "昵称、称呼和性格均为25字以内的单行内容。",
+          "introduction": "",
+          "paid": false
+        },
+        {
+          "title": "聊天记忆与主动联系",
+          "color": "#417979",
+          "items": [
+            {
+              "description": "个人记忆开关",
+              "usage": "更新个人参数 个人记忆 <开启或关闭>",
+              "tag": "",
+              "subheading": ""
+            },
+            {
+              "description": "查看记忆",
+              "usage": "我的记忆",
+              "tag": "",
+              "subheading": ""
+            },
+            {
+              "description": "删除指定记忆",
+              "usage": "遗忘记忆 <序号>",
+              "tag": "",
+              "subheading": ""
+            },
+            {
+              "description": "删除全部记忆",
+              "usage": "清空我的记忆",
+              "tag": "",
+              "subheading": ""
+            },
+            {
+              "description": "开启主动联系",
+              "usage": "允许主动联系｜开启主动联系",
+              "tag": "须由本人选择",
+              "subheading": ""
+            },
+            {
+              "description": "关闭主动联系",
+              "usage": "暂不开启｜关闭主动联系",
+              "tag": "",
+              "subheading": ""
+            },
+            {
+              "description": "设置联系频率",
+              "usage": "主动联系频率 <安静或适度或活跃>",
+              "tag": "",
+              "subheading": ""
+            },
+            {
+              "description": "设置免打扰",
+              "usage": "免打扰时间 <开始HH:MM> <结束HH:MM>",
+              "tag": "北京时间",
+              "subheading": ""
+            }
+          ],
+          "note": "",
+          "introduction": "",
+          "paid": false
+        },
+        {
+          "title": "定时提醒",
+          "color": "#587686",
+          "items": [
+            {
+              "description": "查看定时提醒",
+              "usage": "定时提醒",
+              "tag": "",
+              "subheading": ""
+            },
+            {
+              "description": "新增定时提醒",
+              "usage": "定时提醒 <日期或周期> <正文或附图>",
+              "tag": "",
+              "subheading": ""
+            },
+            {
+              "description": "删除定时提醒",
+              "usage": "取消定时提醒 <序号>",
+              "tag": "",
+              "subheading": ""
+            }
+          ],
+          "note": "",
+          "introduction": "",
+          "paid": false
+        }
+      ]
+    },
+    {
+      "key": "功能",
+      "title": "功能",
+      "sections": [
+        {
+          "title": "游戏资讯",
+          "color": "#3e7476",
+          "items": [
+            {
+              "description": "游戏开服",
+              "usage": "开服 [服务器或体服或体验服]",
+              "tag": "",
+              "subheading": ""
+            },
+            {
+              "description": "游戏新闻",
+              "usage": "剑三新闻｜剑三公告",
+              "tag": "",
+              "subheading": ""
+            },
+            {
+              "description": "更新日志",
+              "usage": "更新公告｜更新｜更新信息｜更新内容 [体服或体验服]",
+              "tag": "",
+              "subheading": ""
+            },
+            {
+              "description": "查看技改",
+              "usage": "技改记录｜技改｜剑三技改",
+              "tag": "",
+              "subheading": ""
+            },
+            {
+              "description": "查看日常",
+              "usage": "日常｜日常查询｜日常任务 [服务器] [偏移天数]",
+              "tag": "",
+              "subheading": ""
+            },
+            {
+              "description": "日常推演",
+              "usage": "日常推演｜日常演算｜预测日常｜活动日历",
+              "tag": "",
+              "subheading": ""
+            },
+            {
+              "description": "每周 PVP 活动时间",
+              "usage": "剑三课程表｜课程表｜剑三周历｜活动周历｜pvp活动",
+              "tag": "",
+              "subheading": ""
+            },
+            {
+              "description": "战场日历",
+              "usage": "战场日历｜战场日常｜战场排表 [战场地图1 战场地图2 …]（支持空格、逗号或顿号分隔）",
+              "tag": "",
+              "subheading": ""
+            },
+            {
+              "description": "马场刷新",
+              "usage": "马场告示｜马场 [服务器]",
+              "tag": "",
+              "subheading": ""
+            },
+            {
+              "description": "今日赤兔记录",
+              "usage": "今日赤兔 [服务器]",
+              "tag": "授权功能",
+              "subheading": ""
+            },
+            {
+              "description": "本周赤兔记录",
+              "usage": "本周赤兔｜赤兔 [服务器]",
+              "tag": "授权功能",
+              "subheading": ""
+            },
+            {
+              "description": "百战BOSS",
+              "usage": "百战",
+              "tag": "授权功能",
+              "subheading": ""
+            },
+            {
+              "description": "名望活动",
+              "usage": "名望｜行侠 [声望名]",
+              "tag": "",
+              "subheading": ""
+            },
+            {
+              "description": "科举题目",
+              "usage": "科举｜科举题目 [题目关键词]",
+              "tag": "",
+              "subheading": ""
+            }
+          ],
+          "note": "",
+          "introduction": "",
+          "paid": false
+        },
+        {
+          "title": "角色信息",
+          "color": "#576e99",
+          "items": [
+            {
+              "description": "绑定角色",
+              "usage": "绑定角色 [服务器] <角色名> [别名]",
+              "tag": "",
+              "subheading": ""
+            },
+            {
+              "description": "设置角色别名",
+              "usage": "设置角色别名｜角色别名 [服务器] <角色名或旧别名> <新别名>",
+              "tag": "",
+              "subheading": ""
+            },
+            {
+              "description": "清除角色别名",
+              "usage": "清除角色别名｜取消角色别名 [服务器] <角色名或别名>",
+              "tag": "",
+              "subheading": ""
+            },
+            {
+              "description": "查看绑定角色",
+              "usage": "我的角色",
+              "tag": "",
+              "subheading": ""
+            },
+            {
+              "description": "切换默认绑定角色",
+              "usage": "切换默认角色｜设置默认角色 [服务器] <角色名或别名>",
+              "tag": "",
+              "subheading": ""
+            },
+            {
+              "description": "解除绑定角色",
+              "usage": "解除绑定｜解除绑定角色｜解绑角色｜解绑 [服务器] <角色名或别名>",
+              "tag": "",
+              "subheading": ""
+            },
+            {
+              "description": "角色信息",
+              "usage": "角色 [服务器] [门派或心法] [角色名、别名或ID]",
+              "tag": "角色 鲸鱼 叶叶 可筛选唐门；省略服务器先查会话绑定服，未命中时分批查各主服；角色 剑胆 鲸鱼 叶叶 只查剑胆琴心",
+              "subheading": ""
+            },
+            {
+              "description": "角色在线",
+              "usage": "在线 [服务器] [角色名或别名]",
+              "tag": "",
+              "subheading": ""
+            },
+            {
+              "description": "装备属性",
+              "usage": "属性｜角色属性｜装分 [服务器] [角色名或别名] [心法 装备类型]",
+              "tag": "",
+              "subheading": ""
+            },
+            {
+              "description": "DPS 模拟",
+              "usage": "dps｜计算器 [服务器] [角色名或别名] [装备项] [模拟循环]",
+              "tag": "装备项可填鲸鱼pve、田螺pve或pve，省略循环时限时10秒选择",
+              "subheading": ""
+            },
+            {
+              "description": "角色战绩",
+              "usage": "战绩 [服务器] [22或33或55] [角色名或别名]",
+              "tag": "",
+              "subheading": ""
+            },
+            {
+              "description": "副本记录",
+              "usage": "副本｜副本记录｜CD [服务器] [角色名或别名]",
+              "tag": "",
+              "subheading": ""
+            },
+            {
+              "description": "副本记录矩阵",
+              "usage": "副本矩阵｜副本汇总｜副本统计 [服务器] [角色1 角色2 …｜全部]",
+              "tag": "直接发送「副本统计」查本人全部绑定角色，@ 用户可查对方全部绑定角色。固定列后自动追加本次查询有记录的其他副本",
+              "subheading": ""
+            },
+            {
+              "description": "添加个人矩阵副本",
+              "usage": "添加矩阵副本｜新增矩阵副本｜添加汇总副本｜新增汇总副本 <副本名>",
+              "tag": "",
+              "subheading": ""
+            },
+            {
+              "description": "删除个人矩阵副本",
+              "usage": "删除矩阵副本｜删除汇总副本 <副本名>",
+              "tag": "",
+              "subheading": ""
+            },
+            {
+              "description": "重置个人矩阵副本",
+              "usage": "重置矩阵副本｜重置汇总副本（默认列保留）",
+              "tag": "",
+              "subheading": ""
+            },
+            {
+              "description": "百战技能",
+              "usage": "百战技能｜精耐 [服务器] [角色名或别名]",
+              "tag": "授权功能",
+              "subheading": ""
+            },
+            {
+              "description": "角色奇遇",
+              "usage": "查询 [奇遇分类] [服务器] [角色名或别名]",
+              "tag": "",
+              "subheading": ""
+            },
+            {
+              "description": "角色资历",
+              "usage": "资历分布 [服务器] [角色名或别名] [视图1至9]",
+              "tag": "授权功能",
+              "subheading": ""
+            },
+            {
+              "description": "烟花记录",
+              "usage": "烟花 [服务器] <角色名或别名>",
+              "tag": "授权功能",
+              "subheading": ""
+            },
+            {
+              "description": "聊天记录",
+              "usage": "聊天记录｜聊天｜发言 [服务器] [角色名或别名]",
+              "tag": "授权功能",
+              "subheading": ""
+            },
+            {
+              "description": "角色名片",
+              "usage": "名片秀｜名片｜QQ秀 [服务器] [角色名或别名]",
+              "tag": "",
+              "subheading": ""
+            },
+            {
+              "description": "名片魔术",
+              "usage": "名片魔术 [动态] [服务器] [角色名或别名]",
+              "tag": "授权功能",
+              "subheading": ""
+            },
+            {
+              "description": "角色全部名片",
+              "usage": "超级秀｜全部名片｜历史名片 [服务器] [角色名或别名]",
+              "tag": "授权功能",
+              "subheading": ""
+            },
+            {
+              "description": "随机名片",
+              "usage": "随机秀｜随机名片 [服务器] [门派或心法] [体型]",
+              "tag": "授权功能",
+              "subheading": ""
+            },
+            {
+              "description": "擦边名片",
+              "usage": "擦边秀｜擦擦秀｜来张色图 [成男或成女]",
+              "tag": "授权功能",
+              "subheading": ""
+            }
+          ],
+          "note": "省略角色名需已有可用绑定；奇遇分类支持绝世、普通、宠物、全部及未触发分类。",
+          "introduction": "",
+          "paid": false
+        },
+        {
+          "title": "装备攻略",
+          "color": "#697949",
+          "items": [
+            {
+              "description": "装备查询",
+              "usage": "装备｜装备详情｜查装备 <装备名或筛选条件>",
+              "tag": "",
+              "subheading": ""
+            },
+            {
+              "description": "五彩石查询",
+              "usage": "五彩石 [属性名或名称 …] [等级=1～6] [页码=N]",
+              "tag": "每页10种",
+              "subheading": ""
+            },
+            {
+              "description": "配装推荐",
+              "usage": "配装 [PVE或PVP] <门派或心法>",
+              "tag": "",
+              "subheading": ""
+            },
+            {
+              "description": "副本小药",
+              "usage": "小药｜小药推荐 [门派或心法]",
+              "tag": "",
+              "subheading": ""
+            },
+            {
+              "description": "宏推荐",
+              "usage": "宏 <门派或心法>",
+              "tag": "",
+              "subheading": ""
+            },
+            {
+              "description": "门派攻略",
+              "usage": "白皮书 [PVE或PVP] <门派或心法>",
+              "tag": "",
+              "subheading": ""
+            },
+            {
+              "description": "门派奇穴",
+              "usage": "奇穴 <心法或别名>",
+              "tag": "",
+              "subheading": ""
+            },
+            {
+              "description": "门派技能",
+              "usage": "技能｜技能详情 <心法或别名>",
+              "tag": "",
+              "subheading": ""
+            },
+            {
+              "description": "门派阵眼",
+              "usage": "阵眼｜阵眼详情 <心法或别名>",
+              "tag": "",
+              "subheading": ""
+            },
+            {
+              "description": "技能加速阈值",
+              "usage": "急速阈值｜加速阈值｜急速｜加速 <技能CD秒数>",
+              "tag": "",
+              "subheading": ""
+            },
+            {
+              "description": "奇遇攻略",
+              "usage": "奇遇攻略｜前置｜奇遇条件｜攻略 <奇遇名>",
+              "tag": "",
+              "subheading": ""
+            },
+            {
+              "description": "成就攻略与完成情况",
+              "usage": "成就百科｜成就｜成就查询 [<服务器> <角色名>|[角色名]] <成就名称或ID>",
+              "tag": "默认本人，支持艾特",
+              "subheading": ""
+            }
+          ],
+          "note": "",
+          "introduction": "",
+          "paid": false
+        },
+        {
+          "title": "交易物价",
+          "color": "#947036",
+          "items": [
+            {
+              "description": "外观物价",
+              "usage": "物价 <外观名>",
+              "tag": "",
+              "subheading": ""
+            },
+            {
+              "description": "添加外观别名",
+              "usage": "提交外观别名 <标准名称> <别名>",
+              "tag": "",
+              "subheading": ""
+            },
+            {
+              "description": "外观分析",
+              "usage": "外观｜外观分析｜分析外观｜外观识别｜识别外观",
+              "tag": "授权功能；附图或回复带图消息，也可在 30 秒内补图",
+              "subheading": ""
+            },
+            {
+              "description": "游戏物价",
+              "usage": "交易行 [服务器] <物品名> [物品ID] [分析]",
+              "tag": "默认规则识别；加分析等待模型",
+              "subheading": ""
+            },
+            {
+              "description": "游戏金价",
+              "usage": "金价 [服务器] [换算值]",
+              "tag": "100元买金、1砖卖金；纯数字按人民币，卖金扣2%",
+              "subheading": ""
+            },
+            {
+              "description": "币种换算",
+              "usage": "换算 <原币种> [目标币种] [服务器] 值",
+              "tag": "剑三金、美元、日元、人民币、韩元、英镑；默认人民币；支持换算金、换算美元等缩写",
+              "subheading": ""
+            },
+            {
+              "description": "稀有掉落",
+              "usage": "掉落 [服务器] <物品名>",
+              "tag": "",
+              "subheading": ""
+            },
+            {
+              "description": "全服稀有掉落",
+              "usage": "全服掉落｜掉落全服 <物品名>",
+              "tag": "",
+              "subheading": ""
+            },
+            {
+              "description": "万宝楼角色概览",
+              "usage": "万宝楼 <商品编号>",
+              "tag": "授权功能",
+              "subheading": ""
+            },
+            {
+              "description": "万宝楼角色搜索",
+              "usage": "万宝楼搜索 [条件=值 ...]",
+              "tag": "授权功能",
+              "subheading": ""
+            },
+            {
+              "description": "道具成本预估",
+              "usage": "成本｜成本预测 [服务器] [技艺等级] <制品名> [数量]",
+              "tag": "技艺等级0至50，默认50；数量默认1",
+              "subheading": ""
+            }
+          ],
+          "note": "",
+          "introduction": "",
+          "paid": false
+        },
+        {
+          "title": "阵营竞技",
+          "color": "#9c584e",
+          "items": [
+            {
+              "description": "阵营沙盘",
+              "usage": "沙盘 [服务器]",
+              "tag": "",
+              "subheading": ""
+            },
+            {
+              "description": "阵营帮战",
+              "usage": "帮战｜帮战查询｜查询帮战 [服务器] [帮会名]",
+              "tag": "",
+              "subheading": ""
+            },
+            {
+              "description": "阵营拍卖",
+              "usage": "阵营拍卖 [服务器] [页码或物品名]",
+              "tag": "授权功能；每页最多两组",
+              "subheading": ""
+            },
+            {
+              "description": "的卢拍卖",
+              "usage": "的卢拍卖｜的卢 [服务器]",
+              "tag": "授权功能",
+              "subheading": ""
+            },
+            {
+              "description": "的卢记录",
+              "usage": "的卢记录｜历史的卢拍卖｜历史的卢 [服务器]",
+              "tag": "授权功能",
+              "subheading": ""
+            }
+          ],
+          "note": "",
+          "introduction": "",
+          "paid": false
+        },
+        {
+          "title": "排行榜单",
+          "color": "#75649a",
+          "items": [
+            {
+              "description": "捕快荣誉榜",
+              "usage": "捕快榜 [服务器或全服]",
+              "tag": "",
+              "subheading": ""
+            },
+            {
+              "description": "江湖浪客榜",
+              "usage": "浪客榜 [服务器或全服]",
+              "tag": "",
+              "subheading": ""
+            },
+            {
+              "description": "决斗挑战榜",
+              "usage": "决斗榜 [服务器或全服]",
+              "tag": "",
+              "subheading": ""
+            },
+            {
+              "description": "名剑大会排行榜",
+              "usage": "名剑排行 [22或33或55]",
+              "tag": "",
+              "subheading": ""
+            },
+            {
+              "description": "名剑大会统计",
+              "usage": "名剑统计 [22或33或55]",
+              "tag": "默认33，比赛模式仅影响前1000分布图",
+              "subheading": ""
+            },
+            {
+              "description": "帮会战功排行榜",
+              "usage": "本周战功榜｜战功榜｜上周战功榜｜赛季战功榜 [服务器]",
+              "tag": "",
+              "subheading": ""
+            },
+            {
+              "description": "试炼之地排行榜",
+              "usage": "试炼｜试炼之地｜试炼榜｜试炼排行 [服务器或全服] <心法或别名>",
+              "tag": "",
+              "subheading": ""
+            },
+            {
+              "description": "个人资历排行榜",
+              "usage": "资历排行 [服务器或全服] [门派]",
+              "tag": "",
+              "subheading": ""
+            },
+            {
+              "description": "个人战阶排行榜",
+              "usage": "战阶排行｜战阶｜战阶榜 [服务器]",
+              "tag": "",
+              "subheading": ""
+            },
+            {
+              "description": "个人名士排行榜",
+              "usage": "名士排行 [服务器]",
+              "tag": "",
+              "subheading": ""
+            },
+            {
+              "description": "个人老江湖排行榜",
+              "usage": "老江湖排行 [服务器]",
+              "tag": "",
+              "subheading": ""
+            },
+            {
+              "description": "个人兵甲藏家排行榜",
+              "usage": "兵甲藏家排行 [服务器]",
+              "tag": "",
+              "subheading": ""
+            },
+            {
+              "description": "个人名师排行榜",
+              "usage": "名师排行 [服务器]",
+              "tag": "",
+              "subheading": ""
+            }
+          ],
+          "note": "捕快榜、浪客榜、决斗榜省略服务器使用个人绑定服，全服无需绑定；捕快、浪客全服按分值汇总前50条；决斗公开与私密合并，按金额取前50条并标明类型。",
+          "introduction": "",
+          "paid": false
+        },
+        {
+          "title": "招募社交",
+          "color": "#987087",
+          "items": [
+            {
+              "description": "副本招募",
+              "usage": "招募 [服务器] [关键词]",
+              "tag": "",
+              "subheading": ""
+            },
+            {
+              "description": "师徒列表",
+              "usage": "师父列表｜找师父｜徒弟列表｜找徒弟 [服务器] [关键词]",
+              "tag": "",
+              "subheading": ""
+            },
+            {
+              "description": "门派社群查询",
+              "usage": "门派群 [服务器] [门派别名] [页码]",
+              "tag": "",
+              "subheading": ""
+            },
+            {
+              "description": "交易社群查询",
+              "usage": "交易群 [服务器] [页码]",
+              "tag": "",
+              "subheading": ""
+            },
+            {
+              "description": "同城社群查询",
+              "usage": "club｜club群 <省份或城市> [页码]",
+              "tag": "",
+              "subheading": ""
+            },
+            {
+              "description": "游戏社群通用查询",
+              "usage": "剑三社群 [群类型] [对应参数] [页码]",
+              "tag": "",
+              "subheading": ""
+            },
+            {
+              "description": "游戏社群分享",
+              "usage": "提交社群｜补充社群 [群类型] [对应资料] [群号]",
+              "tag": "",
+              "subheading": ""
+            }
+          ],
+          "note": "提交资料因群类型而异，缺少资料时按提示补充，提交后等待审核。",
+          "introduction": "",
+          "paid": false
+        },
+        {
+          "title": "娱乐功能",
+          "color": "#a06b4b",
+          "items": [
+            {
+              "description": "生涯鉴定",
+              "usage": "鉴定｜生涯鉴定｜剑三生涯 [服务器] [角色名或别名]",
+              "tag": "授权功能；省略参数使用默认绑定角色",
+              "subheading": ""
+            },
+            {
+              "description": "签到",
+              "usage": "签到",
+              "tag": "",
+              "subheading": ""
+            },
+            {
+              "description": "解卦",
+              "usage": "解卦",
+              "tag": "先签到",
+              "subheading": ""
+            },
+            {
+              "description": "算卦",
+              "usage": "算卦 <问题>",
+              "tag": "消耗 Agent 额度",
+              "subheading": ""
+            },
+            {
+              "description": "AI同人文",
+              "usage": "同人文 <角色名...>",
+              "tag": "消耗 Agent 额度",
+              "subheading": ""
+            },
+            {
+              "description": "跨火盆",
+              "usage": "火盆｜跨火盆｜瘟神",
+              "tag": "",
+              "subheading": ""
+            },
+            {
+              "description": "随机骰子",
+              "usage": "骰子 <数字区间或候选项> [更多候选项]",
+              "tag": "",
+              "subheading": ""
+            },
+            {
+              "description": "吃喝玩乐",
+              "usage": "吃什么｜玩什么｜喝什么",
+              "tag": "",
+              "subheading": ""
+            },
+            {
+              "description": "剑三黄历",
+              "usage": "剑三黄历｜黄历 [角色名]",
+              "tag": "",
+              "subheading": ""
+            },
+            {
+              "description": "模拟黑本",
+              "usage": "黑本 [难度] [副本名]",
+              "tag": "",
+              "subheading": ""
+            },
+            {
+              "description": "试炼模拟",
+              "usage": "试炼模拟｜翻牌 [层数序列]",
+              "tag": "授权功能；默认 123，每位 1～5，最多 10 位",
+              "subheading": ""
+            },
+            {
+              "description": "剑三骚话",
+              "usage": "骚话 [分类或关键词]",
+              "tag": "支持彩虹屁、毒鸡汤、朋友圈",
+              "subheading": ""
+            },
+            {
+              "description": "悲喜报",
+              "usage": "喜报｜悲报 <内容>",
+              "tag": "",
+              "subheading": ""
+            },
+            {
+              "description": "剑三奖状",
+              "usage": "奖状 <角色名>",
+              "tag": "",
+              "subheading": ""
+            },
+            {
+              "description": "水墨圈圈",
+              "usage": "水墨圈圈 [题词] [@用户]",
+              "tag": "",
+              "subheading": ""
+            },
+            {
+              "description": "门派表情包",
+              "usage": "门派表情｜表情包 [门派或心法]",
+              "tag": "",
+              "subheading": ""
+            },
+            {
+              "description": "门派通知书",
+              "usage": "通知书｜录取通知书 [门派] [服务器] <角色名>",
+              "tag": "",
+              "subheading": ""
+            },
+            {
+              "description": "授权名片生成",
+              "usage": "名片生图授权",
+              "tag": "本人确认",
+              "subheading": ""
+            },
+            {
+              "description": "名片生图列表",
+              "usage": "名片生图",
+              "tag": "",
+              "subheading": ""
+            }
+          ],
+          "note": "",
+          "introduction": "",
+          "paid": false
+        },
+        {
+          "title": "实用工具",
+          "color": "#587686",
+          "items": [
+            {
+              "description": "剑三数据分析",
+              "usage": "jcl分析 [文件名.jcl]",
+              "tag": "引用或附带一个JCL文件，按Boss生成图片报告",
+              "subheading": ""
+            },
+            {
+              "description": "查询微博",
+              "usage": "微博查询 <博主>",
+              "tag": "",
+              "subheading": ""
+            },
+            {
+              "description": "每日新闻",
+              "usage": "每日新闻｜每天60s｜60s新闻｜每日早报｜新闻60s",
+              "tag": "",
+              "subheading": ""
+            },
+            {
+              "description": "显卡行情",
+              "usage": "显卡日报｜显卡大盘",
+              "tag": "查看大盘指数与硬件人民币报价",
+              "subheading": ""
+            },
+            {
+              "description": "免费游戏",
+              "usage": "EPIC白嫖｜epic免费｜喜加一",
+              "tag": "",
+              "subheading": ""
+            },
+            {
+              "description": "AI图片鉴定",
+              "usage": "ai鉴定｜ai鉴别",
+              "tag": "授权功能；附带或引用一张图片，检查 OpenAI 来源信号",
+              "subheading": ""
+            },
+            {
+              "description": "来源鉴定",
+              "usage": "来源鉴定",
+              "tag": "附带或引用一张图片，验证隐藏水印",
+              "subheading": ""
+            },
+            {
+              "description": "拼豆图纸",
+              "usage": "拼豆 [长边格数] [颜色上限] [自动或保留] [预览图]",
+              "tag": "附带或引用图片",
+              "subheading": ""
+            },
+            {
+              "description": "吃瓜总结",
+              "usage": "吃瓜 <帖子ID或贴吧链接>",
+              "tag": "",
+              "subheading": ""
+            },
+            {
+              "description": "骗子检查",
+              "usage": "骗子｜骗子查询｜检查｜查人 <QQ号或关键词>",
+              "tag": "",
+              "subheading": ""
+            },
+            {
+              "description": "剑三工具",
+              "usage": "剑三工具｜剑三友链｜三方工具",
+              "tag": "",
+              "subheading": ""
+            },
+            {
+              "description": "剑三活动记录",
+              "usage": "活动记录",
+              "tag": "",
+              "subheading": ""
+            },
+            {
+              "description": "活动打卡",
+              "usage": "打卡 <任务名或活动编号> [服务器] [角色名或别名]",
+              "tag": "",
+              "subheading": ""
+            },
+            {
+              "description": "取消活动打卡",
+              "usage": "取消打卡 <任务名或活动编号> [服务器] [角色名或别名]",
+              "tag": "",
+              "subheading": ""
+            },
+            {
+              "description": "活动补卡",
+              "usage": "补卡 [角色名或别名] <任务名或活动编号> <周N或周X-周Y或次数>",
+              "tag": "",
+              "subheading": ""
+            },
+            {
+              "description": "打卡统计",
+              "usage": "打卡统计｜打卡概览 [服务器] [角色名或别名]",
+              "tag": "",
+              "subheading": ""
+            },
+            {
+              "description": "添加个人笔记",
+              "usage": "笔记 <内容或附图>",
+              "tag": "",
+              "subheading": ""
+            },
+            {
+              "description": "查看个人笔记",
+              "usage": "查询笔记｜查看笔记｜我的笔记",
+              "tag": "",
+              "subheading": ""
+            },
+            {
+              "description": "查看笔记详情",
+              "usage": "笔记详情 <固定序号>",
+              "tag": "",
+              "subheading": ""
+            },
+            {
+              "description": "删除笔记",
+              "usage": "删除笔记 <固定序号>",
+              "tag": "按提示确认",
+              "subheading": ""
+            },
+            {
+              "description": "查看反馈群",
+              "usage": "反馈群｜交流群",
+              "tag": "",
+              "subheading": ""
+            },
+            {
+              "description": "命令智能解析",
+              "usage": "直接发送查询或聊天需求",
+              "tag": "",
+              "subheading": ""
+            },
+            {
+              "description": "感谢名单",
+              "usage": "感谢名单｜赞助名单｜赞助人",
+              "tag": "群聊 / 私聊 · 完整命令",
+              "subheading": ""
+            }
+          ],
+          "note": "打卡仅限本人绑定角色，省略角色使用默认绑定；直接发送查询或聊天需求即可使用智能助手。",
+          "introduction": "",
+          "paid": false
+        }
+      ]
+    },
+    {
+      "key": "订阅",
+      "title": "推送订阅",
+      "sections": [
+        {
+          "title": "推送管理",
+          "color": "#417979",
+          "items": [
+            {
+              "description": "查看推送状态",
+              "usage": "推送管理",
+              "tag": "",
+              "subheading": ""
+            },
+            {
+              "description": "暂停分类推送",
+              "usage": "暂停推送 <剑三或微博或地震>",
+              "tag": "",
+              "subheading": ""
+            },
+            {
+              "description": "恢复分类推送",
+              "usage": "恢复推送 <剑三或微博或地震>",
+              "tag": "",
+              "subheading": ""
+            }
+          ],
+          "note": "暂停保留已有订阅和模板；恢复推送不会新增订阅。",
+          "introduction": "",
+          "paid": false
+        },
+        {
+          "title": "默认推送",
+          "color": "#6f7194",
+          "items": [
+            {
+              "description": "查看默认推送",
+              "usage": "默认推送",
+              "tag": "",
+              "subheading": ""
+            },
+            {
+              "description": "开启地震播报",
+              "usage": "开启地震播报",
+              "tag": "",
+              "subheading": ""
+            },
+            {
+              "description": "关闭地震播报",
+              "usage": "关闭地震播报",
+              "tag": "",
+              "subheading": ""
+            }
+          ],
+          "note": "个人地震播报按本人选择开启，无需绑定剑三服务器；QQ 需在客户端允许机器人主动发消息。",
+          "introduction": "",
+          "paid": false
+        },
+        {
+          "title": "推送订阅",
+          "color": "#6f7194",
+          "items": [
+            {
+              "description": "查看剑三订阅",
+              "usage": "订阅｜剑三订阅",
+              "tag": "",
+              "subheading": ""
+            },
+            {
+              "description": "开启剑三订阅",
+              "usage": "订阅 <类型>",
+              "tag": "",
+              "subheading": ""
+            },
+            {
+              "description": "关闭剑三订阅",
+              "usage": "关闭订阅 <类型>",
+              "tag": "",
+              "subheading": ""
+            },
+            {
+              "description": "一键订阅所有",
+              "usage": "一键订阅 剑三",
+              "tag": "",
+              "subheading": ""
+            },
+            {
+              "description": "设置个性化模板",
+              "usage": "设置订阅模板 <类型> <正文>",
+              "tag": "",
+              "subheading": ""
+            },
+            {
+              "description": "日常订阅格式",
+              "usage": "设置订阅模板 日常 图片|文本",
+              "tag": "",
+              "subheading": ""
+            },
+            {
+              "description": "日常默认格式",
+              "usage": "更新个人参数 日常显示格式 图片|文本",
+              "tag": "",
+              "subheading": ""
+            },
+            {
+              "description": "重置订阅模板",
+              "usage": "重置订阅模板 <类型>",
+              "tag": "",
+              "subheading": ""
+            },
+            {
+              "description": "查看订阅模板",
+              "usage": "查看订阅模板 <类型>",
+              "tag": "",
+              "subheading": ""
+            },
+            {
+              "description": "查看微博订阅",
+              "usage": "微博订阅",
+              "tag": "",
+              "subheading": ""
+            },
+            {
+              "description": "开启微博订阅",
+              "usage": "开启微博订阅 <博主或UID>",
+              "tag": "",
+              "subheading": ""
+            },
+            {
+              "description": "关闭微博订阅",
+              "usage": "关闭微博订阅 <博主或UID>",
+              "tag": "",
+              "subheading": ""
+            },
+            {
+              "description": "一键订阅微博",
+              "usage": "一键订阅 微博",
+              "tag": "官博、咸鱼、副T",
+              "subheading": ""
+            }
+          ],
+          "note": "剑三类型：开服、维护、新闻、公告、更新、日常。发送「剑三订阅」查看当前会话全部可用类型。日常每天北京时间 08:00 推送，开服和维护需绑定服务器。",
+          "introduction": "",
+          "paid": false
+        }
+      ]
+    }
+  ]
+}

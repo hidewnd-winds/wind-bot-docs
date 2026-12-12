@@ -1,0 +1,39 @@
+# 放入 Nginx 的 http 上下文，例如 conf.d/wind-bot-docs.conf。
+# 上层 http 配置应已包含 mime.types。按实际域名和发布目录修改下面两项。
+server {
+    listen 80;
+    server_name docs.example.com;
+    root /srv/wind-bot-docs/dist;
+    index index.html;
+
+    # 入口使用协商缓存，刷新后能拿到带新哈希的资源地址。
+    location = /index.html {
+        add_header Cache-Control "no-cache";
+        try_files $uri =404;
+    }
+
+    location /assets/ {
+        add_header Cache-Control "public, max-age=31536000, immutable";
+        try_files $uri =404;
+    }
+
+    # 头像和示例图是固定文件名，更新后允许浏览器重新验证。
+    location /demos/ {
+        add_header Cache-Control "public, no-cache";
+        try_files $uri =404;
+    }
+
+    location /avatars/ {
+        add_header Cache-Control "public, no-cache";
+        try_files $uri =404;
+    }
+
+    # 只有文档页面由 Vue Router 接管。资源或其他路径不存在时仍返回 404。
+    location ~ ^/(?:private/?|(?:private/)?(?:start|faq|command/[a-z0-9-]+)/?)$ {
+        try_files $uri /index.html;
+    }
+
+    location / {
+        try_files $uri $uri/ =404;
+    }
+}

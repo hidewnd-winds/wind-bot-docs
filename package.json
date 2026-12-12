@@ -1,0 +1,30 @@
+{
+  "name": "wind-bot-docs",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=22.18.0"
+  },
+  "scripts": {
+    "dev": "vite",
+    "sync:commands": "python3 -B scripts/sync_commands.py && node scripts/check-content.ts --report",
+    "render:examples": "python3 -B scripts/render_examples.py",
+    "check:content": "node scripts/check-content.ts",
+    "test": "node --test tests/*.test.ts",
+    "type-check": "vue-tsc --noEmit",
+    "build": "npm run check:content && npm run type-check && vite build",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "@fontsource/geist": "^5.2.0",
+    "vue": "^3.5.0",
+    "vue-router": "^4.6.4"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-vue": "^6.0.0",
+    "typescript": "~5.9.3",
+    "vite": "^7.0.0",
+    "vue-tsc": "^3.1.0"
+  }
+}

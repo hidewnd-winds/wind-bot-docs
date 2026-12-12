@@ -1,0 +1,854 @@
+{
+  "achievement": {
+    "file": "achievement.jpg",
+    "preview": "achievement.jpg",
+    "width": 960,
+    "height": 518
+  },
+  "activities": {
+    "file": "activities.jpg",
+    "preview": "activities-small.jpg",
+    "width": 1080,
+    "height": 412
+  },
+  "adventure": {
+    "file": "adventure.png",
+    "preview": "adventure.png",
+    "width": 496,
+    "height": 496
+  },
+  "adventure-guide": {
+    "file": "adventure-guide.jpg",
+    "preview": "adventure-guide.jpg",
+    "width": 1262,
+    "height": 1869
+  },
+  "album": {
+    "file": "album.png",
+    "preview": "album.png",
+    "width": 2300,
+    "height": 1380
+  },
+  "arena": {
+    "file": "arena.jpg",
+    "preview": "arena.jpg",
+    "width": 780,
+    "height": 735
+  },
+  "arena-rank": {
+    "file": "arena-rank.jpg",
+    "preview": "arena-rank-small.jpg",
+    "width": 1080,
+    "height": 508
+  },
+  "arena-stats": {
+    "file": "arena-stats.jpg",
+    "preview": "arena-stats-small.jpg",
+    "width": 1200,
+    "height": 1853
+  },
+  "armor": {
+    "file": "armor.jpg",
+    "preview": "armor.jpg",
+    "width": 720,
+    "height": 966
+  },
+  "auction": {
+    "file": "auction.jpg",
+    "preview": "auction-small.jpg",
+    "width": 1160,
+    "height": 489
+  },
+  "auction-item": {
+    "file": "auction-item.jpg",
+    "preview": "auction-item-small.jpg",
+    "width": 1080,
+    "height": 373
+  },
+  "award": {
+    "file": "award.jpg",
+    "preview": "award.jpg",
+    "width": 460,
+    "height": 324
+  },
+  "bad": {
+    "file": "bad.jpg",
+    "preview": "bad.jpg",
+    "width": 917,
+    "height": 684
+  },
+  "battle-days": {
+    "file": "battle-days.jpg",
+    "preview": "battle-days-small.jpg",
+    "width": 1680,
+    "height": 930
+  },
+  "battle-last": {
+    "file": "battle-last.jpg",
+    "preview": "battle-last-small.jpg",
+    "width": 1080,
+    "height": 234
+  },
+  "battle-points": {
+    "file": "battle-points.jpg",
+    "preview": "battle-points-small.jpg",
+    "width": 1080,
+    "height": 234
+  },
+  "battle-rank": {
+    "file": "battle-rank.jpg",
+    "preview": "battle-rank-small.jpg",
+    "width": 1080,
+    "height": 558
+  },
+  "battle-season": {
+    "file": "battle-season.jpg",
+    "preview": "battle-season-small.jpg",
+    "width": 1080,
+    "height": 234
+  },
+  "beads": {
+    "file": "beads.png",
+    "preview": "beads.png",
+    "width": 1452,
+    "height": 1570
+  },
+  "beads-preview": {
+    "file": "beads-preview.png",
+    "preview": "beads-preview.png",
+    "width": 1232,
+    "height": 1004
+  },
+  "blacklist": {
+    "file": "blacklist.jpg",
+    "preview": "blacklist.jpg",
+    "width": 880,
+    "height": 651
+  },
+  "boss": {
+    "file": "boss.jpg",
+    "preview": "boss-small.jpg",
+    "width": 1620,
+    "height": 497
+  },
+  "boss-skills": {
+    "file": "boss-skills.jpg",
+    "preview": "boss-skills-small.jpg",
+    "width": 1140,
+    "height": 401
+  },
+  "calendar": {
+    "file": "calendar.jpg",
+    "preview": "calendar-small.jpg",
+    "width": 1260,
+    "height": 443
+  },
+  "card-current": {
+    "file": "card-current.png",
+    "preview": "card-current.png",
+    "width": 437,
+    "height": 581
+  },
+  "card-history": {
+    "file": "card-history.png",
+    "preview": "card-history.png",
+    "width": 554,
+    "height": 737
+  },
+  "card-magic": {
+    "file": "card-history.png",
+    "preview": "card-current.png",
+    "width": 554,
+    "height": 737
+  },
+  "card-pick-female": {
+    "file": "card-pick-female.png",
+    "preview": "card-pick-female.png",
+    "width": 347,
+    "height": 462
+  },
+  "card-pick-male": {
+    "file": "card-pick-male.png",
+    "preview": "card-pick-male.png",
+    "width": 470,
+    "height": 625
+  },
+  "career": {
+    "file": "career.jpg",
+    "preview": "career-small.jpg",
+    "width": 1440,
+    "height": 963
+  },
+  "cd": {
+    "file": "cd.jpg",
+    "preview": "cd.jpg",
+    "width": 720,
+    "height": 507
+  },
+  "collector": {
+    "file": "collector.jpg",
+    "preview": "collector-small.jpg",
+    "width": 1080,
+    "height": 508
+  },
+  "daily": {
+    "file": "daily.jpg",
+    "preview": "daily-small.jpg",
+    "width": 1149,
+    "height": 1373
+  },
+  "daily-later": {
+    "file": "daily-later.jpg",
+    "preview": "daily-later-small.jpg",
+    "width": 1149,
+    "height": 1373
+  },
+  "dps": {
+    "file": "dps.jpg",
+    "preview": "dps-small.jpg",
+    "width": 1180,
+    "height": 730
+  },
+  "drop": {
+    "file": "drop.jpg",
+    "preview": "drop.jpg",
+    "width": 940,
+    "height": 677
+  },
+  "drop-all": {
+    "file": "drop-all.jpg",
+    "preview": "drop-all.jpg",
+    "width": 1060,
+    "height": 720
+  },
+  "duel": {
+    "file": "duel.jpg",
+    "preview": "duel-small.jpg",
+    "width": 1080,
+    "height": 508
+  },
+  "equip": {
+    "file": "equip.jpg",
+    "preview": "equip-small.jpg",
+    "width": 1080,
+    "height": 1213
+  },
+  "equip-arena": {
+    "file": "equip-arena.jpg",
+    "preview": "equip-arena-small.jpg",
+    "width": 1080,
+    "height": 1213
+  },
+  "equip-tianluo": {
+    "file": "equip-tianluo.jpg",
+    "preview": "equip-tianluo-small.jpg",
+    "width": 1080,
+    "height": 1213
+  },
+  "exam": {
+    "file": "exam.jpg",
+    "preview": "exam.jpg",
+    "width": 760,
+    "height": 411
+  },
+  "fame": {
+    "file": "fame.jpg",
+    "preview": "fame-small.jpg",
+    "width": 1080,
+    "height": 508
+  },
+  "fashion": {
+    "file": "fashion.jpg",
+    "preview": "fashion.jpg",
+    "width": 860,
+    "height": 547
+  },
+  "fire": {
+    "file": "fire.gif",
+    "preview": "fire.gif",
+    "width": 600,
+    "height": 338
+  },
+  "flowers": {
+    "file": "flowers.jpg",
+    "preview": "flowers.jpg",
+    "width": 760,
+    "height": 324
+  },
+  "food": {
+    "file": "food.jpg",
+    "preview": "food-small.jpg",
+    "width": 1080,
+    "height": 426
+  },
+  "forbidden": {
+    "file": "forbidden.jpg",
+    "preview": "forbidden.jpg",
+    "width": 900,
+    "height": 731
+  },
+  "formation": {
+    "file": "formation.jpg",
+    "preview": "formation.jpg",
+    "width": 760,
+    "height": 396
+  },
+  "fraud": {
+    "file": "fraud.jpg",
+    "preview": "fraud.jpg",
+    "width": 760,
+    "height": 324
+  },
+  "gold": {
+    "file": "gold.jpg",
+    "preview": "gold.jpg",
+    "width": 760,
+    "height": 1024
+  },
+  "good": {
+    "file": "good.jpg",
+    "preview": "good.jpg",
+    "width": 917,
+    "height": 684
+  },
+  "gpu": {
+    "file": "gpu.jpg",
+    "preview": "gpu-small.jpg",
+    "width": 1536,
+    "height": 1024
+  },
+  "group-status": {
+    "file": "group-status.jpg",
+    "preview": "group-status-small.jpg",
+    "width": 1920,
+    "height": 1656
+  },
+  "group-status-1": {
+    "file": "group-status-1.jpg",
+    "preview": "group-status-1-small.jpg",
+    "width": 1920,
+    "height": 1656
+  },
+  "group-status-2": {
+    "file": "group-status-2.jpg",
+    "preview": "group-status-2-small.jpg",
+    "width": 1920,
+    "height": 1656
+  },
+  "group-status-3": {
+    "file": "group-status-3.jpg",
+    "preview": "group-status-3-small.jpg",
+    "width": 1920,
+    "height": 1656
+  },
+  "group-status-4": {
+    "file": "group-status-4.jpg",
+    "preview": "group-status-4-small.jpg",
+    "width": 1920,
+    "height": 1656
+  },
+  "group-status-5": {
+    "file": "group-status-5.jpg",
+    "preview": "group-status-5-small.jpg",
+    "width": 1920,
+    "height": 1656
+  },
+  "group-status-6": {
+    "file": "group-status-6.jpg",
+    "preview": "group-status-6-small.jpg",
+    "width": 1920,
+    "height": 1656
+  },
+  "group-status-7": {
+    "file": "group-status-7.jpg",
+    "preview": "group-status-7-small.jpg",
+    "width": 1920,
+    "height": 1656
+  },
+  "guards": {
+    "file": "guards.jpg",
+    "preview": "guards-small.jpg",
+    "width": 1080,
+    "height": 479
+  },
+  "guild": {
+    "file": "guild.jpg",
+    "preview": "guild-small.jpg",
+    "width": 1080,
+    "height": 270
+  },
+  "haste": {
+    "file": "haste.jpg",
+    "preview": "haste-small.jpg",
+    "width": 1080,
+    "height": 479
+  },
+  "help-group-功能": {
+    "file": "help-group-功能.jpg",
+    "preview": "help-group-功能-small.jpg",
+    "width": 5652,
+    "height": 2832
+  },
+  "help-group-开团": {
+    "file": "help-group-开团.jpg",
+    "preview": "help-group-开团-small.jpg",
+    "width": 4108,
+    "height": 1927
+  },
+  "help-group-总览": {
+    "file": "help-group-总览.jpg",
+    "preview": "help-group-总览-small.jpg",
+    "width": 5852,
+    "height": 2735
+  },
+  "help-group-群游戏": {
+    "file": "help-group-群游戏.jpg",
+    "preview": "help-group-群游戏-small.jpg",
+    "width": 4108,
+    "height": 2249
+  },
+  "help-group-群管理": {
+    "file": "help-group-群管理.jpg",
+    "preview": "help-group-群管理-small.jpg",
+    "width": 3300,
+    "height": 2003
+  },
+  "help-group-订阅": {
+    "file": "help-group-订阅.jpg",
+    "preview": "help-group-订阅-small.jpg",
+    "width": 2492,
+    "height": 1320
+  },
+  "help-group-高级授权": {
+    "file": "help-group-高级授权.jpg",
+    "preview": "help-group-高级授权-small.jpg",
+    "width": 1684,
+    "height": 950
+  },
+  "help-personal-个人管理": {
+    "file": "help-personal-个人管理.jpg",
+    "preview": "help-personal-个人管理-small.jpg",
+    "width": 2492,
+    "height": 1648
+  },
+  "help-personal-功能": {
+    "file": "help-personal-功能.jpg",
+    "preview": "help-personal-功能-small.jpg",
+    "width": 4916,
+    "height": 3152
+  },
+  "help-personal-总览": {
+    "file": "help-personal-总览.jpg",
+    "preview": "help-personal-总览-small.jpg",
+    "width": 5004,
+    "height": 3198
+  },
+  "help-personal-订阅": {
+    "file": "help-personal-订阅.jpg",
+    "preview": "help-personal-订阅-small.jpg",
+    "width": 2492,
+    "height": 1312
+  },
+  "homophone-1": {
+    "file": "homophone-1.jpg",
+    "preview": "homophone-1.jpg",
+    "width": 470,
+    "height": 675
+  },
+  "horse": {
+    "file": "horse.jpg",
+    "preview": "horse-small.jpg",
+    "width": 1080,
+    "height": 529
+  },
+  "horse-week": {
+    "file": "horse-week.jpg",
+    "preview": "horse-week-small.jpg",
+    "width": 1080,
+    "height": 589
+  },
+  "idiom": {
+    "file": "idiom.jpg",
+    "preview": "idiom.jpg",
+    "width": 780,
+    "height": 240
+  },
+  "idiom-first": {
+    "file": "idiom-first.jpg",
+    "preview": "idiom-first.jpg",
+    "width": 780,
+    "height": 420
+  },
+  "idiom-hint": {
+    "file": "idiom-hint.jpg",
+    "preview": "idiom-hint.jpg",
+    "width": 780,
+    "height": 240
+  },
+  "idiom-win": {
+    "file": "idiom-win.jpg",
+    "preview": "idiom-win.jpg",
+    "width": 780,
+    "height": 600
+  },
+  "ink": {
+    "file": "ink.jpg",
+    "preview": "ink.jpg",
+    "width": 640,
+    "height": 640
+  },
+  "jcl": {
+    "file": "jcl.jpg",
+    "preview": "jcl-small.jpg",
+    "width": 1100,
+    "height": 1144
+  },
+  "loot": {
+    "file": "loot.jpg",
+    "preview": "loot-small.jpg",
+    "width": 1280,
+    "height": 415
+  },
+  "luck": {
+    "file": "luck.jpg",
+    "preview": "luck.jpg",
+    "width": 900,
+    "height": 449
+  },
+  "map": {
+    "file": "map.jpg",
+    "preview": "map-small.jpg",
+    "width": 1297,
+    "height": 893
+  },
+  "masters": {
+    "file": "masters.jpg",
+    "preview": "masters-small.jpg",
+    "width": 1080,
+    "height": 390
+  },
+  "matrix": {
+    "file": "matrix.jpg",
+    "preview": "matrix.jpg",
+    "width": 982,
+    "height": 525
+  },
+  "morning": {
+    "file": "morning.jpg",
+    "preview": "morning.jpg",
+    "width": 576,
+    "height": 668
+  },
+  "notes": {
+    "file": "notes.jpg",
+    "preview": "notes.jpg",
+    "width": 920,
+    "height": 669
+  },
+  "open": {
+    "file": "open.jpg",
+    "preview": "open.jpg",
+    "width": 300,
+    "height": 187
+  },
+  "order": {
+    "file": "order.jpg",
+    "preview": "order.jpg",
+    "width": 640,
+    "height": 678
+  },
+  "patch": {
+    "file": "patch.jpg",
+    "preview": "patch.jpg",
+    "width": 770,
+    "height": 367
+  },
+  "personal-reminders": {
+    "file": "personal-reminders.jpg",
+    "preview": "personal-reminders.jpg",
+    "width": 880,
+    "height": 778
+  },
+  "pet": {
+    "file": "pet.jpg",
+    "preview": "pet.jpg",
+    "width": 640,
+    "height": 430
+  },
+  "pet-help": {
+    "file": "pet-help.jpg",
+    "preview": "pet-help-small.jpg",
+    "width": 1080,
+    "height": 3551
+  },
+  "profile": {
+    "file": "profile.jpg",
+    "preview": "profile-small.jpg",
+    "width": 1440,
+    "height": 1262
+  },
+  "progress": {
+    "file": "progress.jpg",
+    "preview": "progress-small.jpg",
+    "width": 1080,
+    "height": 982
+  },
+  "projection": {
+    "file": "projection.jpg",
+    "preview": "projection-small.jpg",
+    "width": 1140,
+    "height": 1015
+  },
+  "ranking": {
+    "file": "ranking.jpg",
+    "preview": "ranking.jpg",
+    "width": 688,
+    "height": 503
+  },
+  "recruit": {
+    "file": "recruit.jpg",
+    "preview": "recruit-small.jpg",
+    "width": 1220,
+    "height": 346
+  },
+  "rejections": {
+    "file": "rejections.jpg",
+    "preview": "rejections.jpg",
+    "width": 880,
+    "height": 677
+  },
+  "reminders": {
+    "file": "reminders.jpg",
+    "preview": "reminders.jpg",
+    "width": 880,
+    "height": 778
+  },
+  "reputation": {
+    "file": "reputation.jpg",
+    "preview": "reputation.jpg",
+    "width": 560,
+    "height": 275
+  },
+  "riddle": {
+    "file": "riddle.png",
+    "preview": "riddle.png",
+    "width": 580,
+    "height": 112
+  },
+  "sale": {
+    "file": "sale.jpg",
+    "preview": "sale-small.jpg",
+    "width": 1920,
+    "height": 859
+  },
+  "school": {
+    "file": "school.jpg",
+    "preview": "school-small.jpg",
+    "width": 1448,
+    "height": 1086
+  },
+  "seniority": {
+    "file": "seniority.jpg",
+    "preview": "seniority.jpg",
+    "width": 980,
+    "height": 522
+  },
+  "seniority-rank": {
+    "file": "seniority-rank.jpg",
+    "preview": "seniority-rank-small.jpg",
+    "width": 1080,
+    "height": 508
+  },
+  "sign": {
+    "file": "sign.jpg",
+    "preview": "sign.jpg",
+    "width": 800,
+    "height": 421
+  },
+  "skills": {
+    "file": "skills.jpg",
+    "preview": "skills-small.jpg",
+    "width": 1120,
+    "height": 464
+  },
+  "speech": {
+    "file": "speech.jpg",
+    "preview": "speech.jpg",
+    "width": 820,
+    "height": 402
+  },
+  "sponsors": {
+    "file": "sponsors.jpg",
+    "preview": "sponsors-small.jpg",
+    "width": 1080,
+    "height": 620
+  },
+  "steed": {
+    "file": "steed.jpg",
+    "preview": "steed-small.jpg",
+    "width": 1080,
+    "height": 366
+  },
+  "steed-history": {
+    "file": "steed-history.jpg",
+    "preview": "steed-history-small.jpg",
+    "width": 1080,
+    "height": 477
+  },
+  "sticker-random": {
+    "file": "sticker-random.jpg",
+    "preview": "sticker-random.jpg",
+    "width": 730,
+    "height": 750
+  },
+  "sticker-tangmen": {
+    "file": "sticker-tangmen.jpg",
+    "preview": "sticker-tangmen.jpg",
+    "width": 161,
+    "height": 129
+  },
+  "students": {
+    "file": "students.jpg",
+    "preview": "students-small.jpg",
+    "width": 1080,
+    "height": 390
+  },
+  "talents": {
+    "file": "talents.jpg",
+    "preview": "talents-small.jpg",
+    "width": 1120,
+    "height": 464
+  },
+  "teacher": {
+    "file": "teacher.jpg",
+    "preview": "teacher-small.jpg",
+    "width": 1080,
+    "height": 508
+  },
+  "team-2": {
+    "file": "team-2.jpg",
+    "preview": "team-2.jpg",
+    "width": 920,
+    "height": 897
+  },
+  "team-3": {
+    "file": "team-3.jpg",
+    "preview": "team-3.jpg",
+    "width": 920,
+    "height": 897
+  },
+  "team-empty": {
+    "file": "team-empty.jpg",
+    "preview": "team-empty.jpg",
+    "width": 920,
+    "height": 897
+  },
+  "team-one": {
+    "file": "team-one.jpg",
+    "preview": "team-one.jpg",
+    "width": 920,
+    "height": 897
+  },
+  "team-practice": {
+    "file": "team-practice.jpg",
+    "preview": "team-practice.jpg",
+    "width": 920,
+    "height": 897
+  },
+  "trade": {
+    "file": "trade.jpg",
+    "preview": "trade.jpg",
+    "width": 1024,
+    "height": 758
+  },
+  "trade-1": {
+    "file": "trade-1.jpg",
+    "preview": "trade-1-small.jpg",
+    "width": 1800,
+    "height": 1169
+  },
+  "trade-2": {
+    "file": "trade-2.jpg",
+    "preview": "trade-2-small.jpg",
+    "width": 1800,
+    "height": 1169
+  },
+  "trade-3": {
+    "file": "trade-3.jpg",
+    "preview": "trade-3-small.jpg",
+    "width": 1800,
+    "height": 1169
+  },
+  "trade-4": {
+    "file": "trade-4.jpg",
+    "preview": "trade-4-small.jpg",
+    "width": 1800,
+    "height": 1169
+  },
+  "trial": {
+    "file": "trial.jpg",
+    "preview": "trial.jpg",
+    "width": 960,
+    "height": 1065
+  },
+  "trial-rank": {
+    "file": "trial-rank.jpg",
+    "preview": "trial-rank-small.jpg",
+    "width": 1080,
+    "height": 508
+  },
+  "veteran": {
+    "file": "veteran.jpg",
+    "preview": "veteran-small.jpg",
+    "width": 1080,
+    "height": 508
+  },
+  "wanderer": {
+    "file": "wanderer.jpg",
+    "preview": "wanderer-small.jpg",
+    "width": 1080,
+    "height": 479
+  },
+  "week": {
+    "file": "week.jpg",
+    "preview": "week-small.jpg",
+    "width": 1560,
+    "height": 965
+  },
+  "weibo": {
+    "file": "weibo.jpg",
+    "preview": "weibo.jpg",
+    "width": 820,
+    "height": 520
+  },
+  "weibo-post": {
+    "file": "weibo-post.jpg",
+    "preview": "weibo-post.jpg",
+    "width": 520,
+    "height": 610
+  },
+  "wordle": {
+    "file": "wordle.png",
+    "preview": "wordle.png",
+    "width": 230,
+    "height": 530
+  },
+  "wordle-first": {
+    "file": "wordle-first.png",
+    "preview": "wordle-first.png",
+    "width": 230,
+    "height": 530
+  },
+  "wordle-hint": {
+    "file": "wordle-hint.png",
+    "preview": "wordle-hint.png",
+    "width": 230,
+    "height": 80
+  },
+  "wordle-win": {
+    "file": "wordle-win.png",
+    "preview": "wordle-win.png",
+    "width": 230,
+    "height": 530
+  }
+}
