@@ -2,6 +2,7 @@
   margin: 20px 0 9px;
 }
 .demo-stage {
+  position: relative;
   display: grid;
   grid-template-columns: minmax(0, 1fr);
   scroll-margin-block: 14px;
@@ -88,6 +89,14 @@
   padding: 1px 5px;
   border-radius: 4px;
 }
+.level.owner {
+  background: #f8be4a;
+  color: #3d2900;
+}
+.bubble strong {
+  font-weight: 600;
+  font-size: 1.06em;
+}
 .bubble {
   background: #393939;
   border-radius: 12px;
@@ -173,6 +182,39 @@
 }
 .keys button:active {
   background: #155284;
+}
+.demo-stage:has(.auth-link) .chat-pane {
+  /* 权限面板、确认结果和下一轮对话共用一个高度，避免轮播带动后面的教程。 */
+  height: min(440px, 68svh);
+}
+@media (max-width: 850px) {
+  #app:has(.auth-in-view) .back-to-top {
+    visibility: hidden;
+  }
+}
+.keys .auth-link {
+  position: relative;
+  border-color: #868686;
+  color: #fff;
+}
+.auth-link svg {
+  position: absolute;
+  right: 6px;
+  top: 5px;
+  font-size: 0.85em;
+  color: #c8c8c8;
+}
+@media (prefers-reduced-motion: no-preference) {
+  .auth-in-view .conversation .message:last-child:not(.waiting) .auth-link {
+    animation: open-permissions 850ms ease-in 1650ms;
+  }
+  @keyframes open-permissions {
+    65% {
+      color: #8cd5ff;
+      background: #134567;
+      border-color: #66c4ff;
+    }
+  }
 }
 .caption {
   font-size: 13px;

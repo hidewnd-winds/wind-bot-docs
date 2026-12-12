@@ -504,7 +504,7 @@ dd {
 .drawer h2 {
   font-size: 20px;
 }
-.guide section p {
+.guide section > p {
   color: #454c55;
   margin: 8px 0;
   line-height: 1.85;

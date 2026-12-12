@@ -599,6 +599,12 @@
     "width": 1140,
     "height": 1015
   },
+  "qq-invite": {
+    "file": "qq-invite.jpg",
+    "preview": "qq-invite.jpg",
+    "width": 1280,
+    "height": 2276
+  },
   "ranking": {
     "file": "ranking.jpg",
     "preview": "ranking.jpg",

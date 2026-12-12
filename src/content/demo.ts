@@ -2,10 +2,12 @@ export type Scene = "group" | "personal";
 
 // 命令链接会先发一条用户消息，回调按钮只追加机器人的响应。
 export type Action =
-  { label: string; target: string; index: number; send: boolean } | { label: string; replies: Message[] };
+  | { label: string; target: string; index: number; send: boolean }
+  | { label: string; replies: Message[]; authorization?: true };
 
 export interface Message {
-  user?: boolean;
+  user?: boolean | "owner";
+  heading?: string;
   text?: string;
   image?: string;
   imageFirst?: boolean;

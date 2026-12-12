@@ -64,6 +64,9 @@ async function copy(kind: "链接" | "命令") {
       </button>
     </div>
     <p class="summary">{{ command.summary }}</p>
+    <RouterLink v-if="command.id === 'adopt'" class="invite-guide" :to="docsPath(scene, '/start')">
+      查看搜索和扫码邀请入群的步骤
+    </RouterLink>
     <dl>
       <div>
         <dt>命令格式</dt>
@@ -124,3 +127,12 @@ async function copy(kind: "链接" | "命令") {
     />
   </article>
 </template>
+
+<style scoped>
+.invite-guide {
+  display: inline-block;
+  margin-bottom: 14px;
+  text-decoration: underline;
+  text-underline-offset: 4px;
+}
+</style>

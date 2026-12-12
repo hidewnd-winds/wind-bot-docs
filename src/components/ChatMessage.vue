@@ -23,8 +23,9 @@ const broken = ref(false);
     <div class="body">
       <div class="sender">
         <template v-if="message.user">
-          <span v-if="group" class="level">{{ admin ? "LV23 管理员" : "LV23" }}</span
-          >小侠客
+          <span v-if="message.user === 'owner'" class="level owner">群主</span>
+          <span v-else-if="group" class="level">{{ admin ? "LV23 管理员" : "LV23" }}</span>
+          小侠客
         </template>
         <template v-else>王二喵 <Icon name="bot" /></template>
       </div>
@@ -33,7 +34,8 @@ const broken = ref(false);
         :class="{ 'with-image': asset, 'has-buttons': message.buttons }"
         :style="asset && { '--natural': asset.width + 'px', '--ratio': asset.width / asset.height }"
       >
-        <p v-if="message.text">{{ message.text }}</p>
+        <strong v-if="message.heading">{{ message.heading }}</strong>
+        <p v-if="message.text"><template v-if="message.user === 'owner'">@王二喵 </template>{{ message.text }}</p>
         <button
           v-if="asset && message.image"
           class="picture"
@@ -59,8 +61,14 @@ const broken = ref(false);
           </button>
         </div>
         <div v-for="(row, i) in message.buttons" :key="i" class="keys">
-          <button v-for="action in row" :key="action.label" @click="$emit('action', action)">
+          <button
+            v-for="action in row"
+            :key="action.label"
+            :class="{ 'auth-link': 'authorization' in action }"
+            @click="$emit('action', action)"
+          >
             {{ action.label }}
+            <Icon v-if="'authorization' in action" name="link" />
           </button>
         </div>
       </div>

@@ -129,6 +129,31 @@ test("群配置面板按开关状态刷新，禁用后仅能重新启用机器�
   assert.equal(initial.buttons![1][0].label, "关闭智能助手");
 });
 
+test("群号决定授权入口，配置引导可经免艾特进入授权并继续绑定", () => {
+  const examples = group.get("authorize")!.examples;
+  for (const { command, messages } of examples) {
+    const [request, reply] = messages;
+    assert.equal(request.user, "owner");
+    assert.equal(request.text, command);
+    assert.match(reply.text!, /获取群内全部消息/);
+    assert.match(reply.text!, /机器人主动在群聊内发言/);
+    if (/ \d+$/.test(command)) {
+      assert.ok("authorization" in reply.buttons![0][0]);
+    } else {
+      assert.equal(reply.buttons, undefined);
+    }
+  }
+  const setup = group.get("setup")!.examples[0].messages[1];
+  const [, permissions] = followUp(setup.links![0], group);
+  const [request, guide] = followUp(permissions.buttons![0][0], group);
+  assert.match(request.text!, /^免艾特 \d+$/);
+  const [done] = followUp(guide.buttons![0][0], group);
+  const [next, binding] = followUp(done.links![1], group);
+  assert.equal(next.text, "下一步");
+  assert.match(binding.text!, /绑定服务器/);
+  assert.equal(personal.has("authorize"), false);
+});
+
 test("交易行候选各有明细，日常格式切换沿用所在场景的命令", () => {
   for (const catalog of [group, personal]) {
     const listing = catalog.get("trade")!.examples[0].messages[1];

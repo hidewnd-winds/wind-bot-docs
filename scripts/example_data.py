@@ -33,7 +33,7 @@ def boards():
     yield "album", render_album({"1": 2, "3": 1, "21": 1, "78": 1, "121": 1})
     for key in ("card-current", "card-history", "card-pick-male", "card-pick-female"):
         yield key, (ROOT / f"public/demos/{key}.png").read_bytes()
-    for key in ("homophone-1", "sticker-tangmen", "sticker-random"):
+    for key in ("homophone-1", "qq-invite", "sticker-tangmen", "sticker-random"):
         yield key, (ROOT / f"public/demos/{key}.jpg").read_bytes()
     yield "adventure-guide", (BOT / "src/assets/img/adventure/三山四海.jpg").read_bytes()
     module = ModuleType("perler")

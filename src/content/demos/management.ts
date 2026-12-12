@@ -6,12 +6,44 @@ import {
   picture,
   send,
   type Action,
+  type Example,
   type Library,
   type Scene,
 } from "../demo.ts";
 
 const policy =
-  "请群主在手机 QQ 中打开：\n群设置 → 群机器人 → 本机器人 → 管理\n消息范围：获取群内全部消息\n主动发言：开启";
+  "1. 打开手机 QQ，进入群设置 → 群机器人。\n" +
+  "2. 找到王二喵，进入管理页面。\n" +
+  "3. 将消息范围设为「获取群内全部消息」，即可免 @ 使用。\n" +
+  "4. 若要接收订阅推送，开启「机器人主动在群聊内发言」。";
+
+const authorizationButton: Action = {
+  label: "前往授权",
+  authorization: true,
+  replies: [
+    {
+      text: "回到 QQ 群，发送「配置引导」开始设置。已有引导时可发送「下一步」继续。",
+      links: [send("配置引导", "setup"), send("下一步", "next")],
+    },
+  ],
+};
+
+// 群号仅用于演示。真实 @ 在 QQ 中选择，不写入可复制的命令文本。
+function authorizationExample(command: string): Example {
+  const withGroup = command.includes(" ");
+  return {
+    command,
+    messages: [
+      { user: "owner", text: command },
+      {
+        heading: "群主授权操作指引",
+        text: withGroup ? policy : policy + "\n发送「免艾特 群号」也可获取授权入口，请填本群的数字群号。",
+        buttons: withGroup ? [[authorizationButton]] : undefined,
+      },
+    ],
+  };
+}
+
 const binding = {
   text: "绑定服务器\n当前服务器：未绑定\n绑定后，服务器相关查询和订阅会使用本群服务器。",
   links: [send("剑胆琴心", "server"), send("梦江南", "server", 1)],
@@ -101,8 +133,9 @@ export const management: Library = {
         ],
       }),
       example("配置引导 授权", {
-        text: "第 1 步 · 开启消息权限\n" + policy,
-        links: [send("免艾特", "authorize")],
+        heading: "第 1 步 · 开启消息权限",
+        text: policy + "\n点「免艾特」，将占位文字换成本群的数字群号再发送。授权后可继续下一步。",
+        buttons: [[send("免艾特", "authorize")], [button("完成配置，下一步", "next")]],
       }),
       example("配置引导 绑定", binding),
       example("配置引导 订阅", {
@@ -213,21 +246,25 @@ export const management: Library = {
   机器人消息管理: {
     添加机器人为好友: demo(
       "adopt",
-      "在 QQ 中获取王二喵分享入口，按客户端提示添加。",
+      "在 QQ 打开王二喵的机器人名片，可添加好友。想邀请入群，也可以搜索「王二喵」或扫码。",
       example("领养机器人", {
         text: "领养王二喵",
-        links: [answer("点击领养王二喵", { text: "演示到此结束。实际添加请在 QQ 中打开机器人名片。" })],
+        links: [
+          answer("点击领养王二喵", picture("qq-invite", "用手机 QQ 扫码打开王二喵名片，选择添加好友或邀请加入群聊。")),
+        ],
       }),
     ),
-    官Q机器人授权指引: demo(
-      "authorize",
-      "由群主在手机 QQ 设置权限，提供群号可查看授权入口。",
-      example("免艾特", policy),
-      example("主动授权 123456789", {
-        text: "请群主完成本群的消息授权。",
-        buttons: [[answer("前往授权", { text: "请在手机 QQ 的机器人管理页面完成授权。" })]],
-      }),
-    ),
+    官Q机器人授权指引: {
+      ...demo(
+        "authorize",
+        "请群主在手机 QQ 里 @ 王二喵，发送带群号的命令后点「前往授权」。免 @ 用于直接发送命令，主动发言用于接收推送。",
+        authorizationExample("免艾特 123456789"),
+        authorizationExample("免艾特"),
+        authorizationExample("主动授权 123456789"),
+      ),
+      title: "群聊授权管理",
+      parameters: "将 123456789 换成本群的数字群号。省略群号时只显示手动设置步骤。",
+    },
     智能助手开关: toggle("assistant", "控制是否由智能助手理解自然语言请求。", "智能助手"),
     机器人搭话: toggle("interject", "独立调整机器人在群聊中的主动搭话。", "群搭话"),
     设置机器人性格: demo(
