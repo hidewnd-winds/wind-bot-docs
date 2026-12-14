@@ -13,6 +13,7 @@ const mentionScope = "仅接收 @ 机器人的消息";
 const groupScope = "获取群内全部消息";
 const allMessages = ref(!props.autoplay);
 const proactive = ref(!props.autoplay);
+// 日常查询和推送无需管理员权限，演示中仅允许用户手动开启。
 const manager = ref(false);
 
 function agree() {
@@ -30,13 +31,12 @@ const player = playback(
     step.value = frame;
     if (frame === 2) allMessages.value = true;
     if (frame === 3) proactive.value = true;
-    if (frame === 4) manager.value = true;
   },
   agree,
 );
 watchEffect(() => player.view(props.playing && props.autoplay && !manual.value));
 onMounted(() => {
-  if (props.autoplay) player.play(5);
+  if (props.autoplay) player.play(4);
   else panel.value?.focus({ preventScroll: true });
 });
 onBeforeUnmount(player.stop);
@@ -221,14 +221,12 @@ onBeforeUnmount(player.stop);
 }
 [data-step="1"] .scope,
 [data-step="2"] .scope small,
-[data-step="3"] .proactive,
-[data-step="4"] .manager small {
+[data-step="3"] .proactive {
   color: #72cbff;
 }
 [data-step="1"] .scope::after,
 [data-step="3"] .proactive::after,
-[data-step="4"] .manager::after,
-[data-step="5"] .consent::after {
+[data-step="4"] .consent::after {
   content: "";
   position: absolute;
   top: 50%;
@@ -241,7 +239,7 @@ onBeforeUnmount(player.stop);
   pointer-events: none;
   animation: tap 850ms ease-out infinite;
 }
-[data-step="5"] .consent::after {
+[data-step="4"] .consent::after {
   border-color: white;
 }
 @keyframes tap {
