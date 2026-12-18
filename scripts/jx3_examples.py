@@ -1,6 +1,9 @@
 """与命令示例对应的游戏资料。日期、物价和玩家记录都为演示值。"""
 
+from base64 import b64encode
 from datetime import date, timedelta
+
+from bot_source import BOT
 
 SERVER = "剑胆琴心"
 ROLE = "叶叶"
@@ -383,8 +386,77 @@ def queries():
                     "duration": "04:21",
                     "end_time": "12月12日 20:03",
                     "won": True,
-                }
+                    "mvp": True,
+                },
+                {
+                    "kungfu": "惊羽诀",
+                    "avg_grade": 12,
+                    "pvp_type": "3V3",
+                    "total_mmr": 1968,
+                    "mmr_change": "-9",
+                    "mmr_positive": False,
+                    "duration": "03:45",
+                    "end_time": "12月12日 19:51",
+                    "won": False,
+                    "mvp": False,
+                },
             ],
+        },
+    )
+    sect_icon = lambda icon_id: (
+        "data:image/svg+xml;base64,"
+        + b64encode((BOT / f"src/assets/templates/img/sect/vector/{icon_id}.svg").read_bytes()).decode("ascii")
+    )
+    yield (
+        "role-stats",
+        "角色统计",
+        {
+            "total": 2,
+            "query_time": "2026-12-12 18:30:00",
+            "sections": {
+                "十人周常": [("10人狼牙堡", 101)],
+                "25人主流": [("25人普通白帝江关", 201), ("25人英雄白帝江关", 202)],
+            },
+            "groups": {
+                SERVER: [
+                    {
+                        "name": ROLE,
+                        "is_default": True,
+                        "school": "唐门",
+                        "body": "成女",
+                        "alias": "小唐",
+                        "kungfu": "惊羽诀",
+                        "equip_type": "秘境挑战",
+                        "score": 41720,
+                        "grades": {"2v2": 10, "3v3": 12, "5v5": 0},
+                        "wins": 5,
+                        "progress": {101: "5/5", 201: "3/5", 202: "1/5"},
+                        "school_color": "#14267A",
+                        "school_text": "#FFFFFF",
+                        "online_mark_color": "#FFFFFF",
+                        "online_mark_opacity": "0.14",
+                        "school_icon": sect_icon(10),
+                    },
+                    {
+                        "name": "折枝",
+                        "is_default": False,
+                        "school": "七秀",
+                        "body": "成女",
+                        "alias": "",
+                        "kungfu": "云裳心经",
+                        "equip_type": "秘境挑战",
+                        "score": 40860,
+                        "grades": {"2v2": 0, "3v3": 11, "5v5": 9},
+                        "wins": 3,
+                        "progress": {101: "3/5", 201: "5/5", 202: "2/5"},
+                        "school_color": "#F58196",
+                        "school_text": "#16131C",
+                        "online_mark_color": "#16131C",
+                        "online_mark_opacity": "0.12",
+                        "school_icon": sect_icon(4),
+                    },
+                ]
+            },
         },
     )
     yield (

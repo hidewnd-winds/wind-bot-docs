@@ -42,6 +42,7 @@ test("别名、命令和示例搜索能定位对应模块，并保持同名功�
     ["活动日历", "projection"],
     ["dps", "dps"],
     ["奇遇图鉴", "album"],
+    ["角色统计", "role-stats"],
   ]) {
     assert.equal(search("group", term)[0].id, id, term);
   }

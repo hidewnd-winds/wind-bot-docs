@@ -33,7 +33,7 @@
     "file": "arena.jpg",
     "preview": "arena.jpg",
     "width": 780,
-    "height": 735
+    "height": 792
   },
   "arena-rank": {
     "file": "arena-rank.jpg",
@@ -386,8 +386,8 @@
   "help-group-功能": {
     "file": "help-group-功能.jpg",
     "preview": "help-group-功能-small.jpg",
-    "width": 5652,
-    "height": 2832
+    "width": 5631,
+    "height": 2842
   },
   "help-group-开团": {
     "file": "help-group-开团.jpg",
@@ -434,14 +434,14 @@
   "help-personal-功能": {
     "file": "help-personal-功能.jpg",
     "preview": "help-personal-功能-small.jpg",
-    "width": 4916,
-    "height": 3152
+    "width": 5670,
+    "height": 2822
   },
   "help-personal-总览": {
     "file": "help-personal-总览.jpg",
     "preview": "help-personal-总览-small.jpg",
-    "width": 5004,
-    "height": 3198
+    "width": 4999,
+    "height": 3201
   },
   "help-personal-订阅": {
     "file": "help-personal-订阅.jpg",
@@ -640,6 +640,12 @@
     "preview": "riddle.png",
     "width": 580,
     "height": 112
+  },
+  "role-stats": {
+    "file": "role-stats.jpg",
+    "preview": "role-stats.jpg",
+    "width": 720,
+    "height": 846
   },
   "sale": {
     "file": "sale.jpg",
