@@ -64,6 +64,15 @@ export const market: Library = {
     门派技能: illustrated("skills", "按心法列出招式及效果，支持心法别名。", "技能 花间游"),
     门派阵眼: illustrated("formation", "查询指定心法的阵法名称和各重效果。", "阵眼 花间游"),
     技能加速阈值: illustrated("haste", "填入技能原始冷却秒数，比较各加速档位的实际时长。", "急速阈值 1.5"),
+    试炼首领秒伤: {
+      ...demo(
+        "trial-dps",
+        "查询当前赛季试炼之地指定层数各首领的血量、通关秒伤与完美秒伤要求。",
+        example("试炼秒伤", picture("trial-dps")),
+        example("试炼dps 20", picture("trial-dps-20")),
+      ),
+      parameters: "层数范围 1～120，省略时默认查询第 10 层；也可使用「试炼dps」或「秒伤」。",
+    },
     奇遇攻略: demo(
       "adventure-guide",
       "输入奇遇名称或别名，查看前置条件和攻略图。",

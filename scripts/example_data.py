@@ -97,6 +97,33 @@ def templates():
             "activities": [],
         },
     )
+    yield (
+        "daily-theme",
+        "plugin_jx3/日常查询_dgyx.html",
+        {
+            "server": "剑胆琴心",
+            "date": "2026-12-12",
+            "week": "六",
+            "war": "大战！英雄九老洞",
+            "battle": "云湖天池",
+            "orecar": "昆仑",
+            "rescue": "驰援·龙门荒漠",
+            "school": "唐门",
+            "lucky": ["小落墨", "小叮当"],
+            "weekly": {"conn": ["茶馆悬赏", "瞿塘峡·美人图"], "raid": ["九老洞", "狼牙堡·战兽山"]},
+            "card": ["红木长桌", "青瓷香炉"],
+            "draw": [],
+            "activities": [
+                {
+                    "name": "道诡异仙联动",
+                    "activity_type": "联动",
+                    "remaining_days": 14,
+                    "start_at": "2026-12-12 07:00:00",
+                    "end_at": "2027-01-09 07:00:00",
+                }
+            ],
+        },
+    )
     user_pic = (ROOT / "public/avatars/user.jpg").as_uri()
     plugins = [
         {"managed": True, "enabled": True, "name": name, "depth": 0, "code": code}
@@ -117,6 +144,7 @@ def templates():
         "protocol": "qq",
         "avatar_src": "../img/sect/惊羽诀.png",
         "group_enabled": True,
+        "activity_theme_enabled": False,
         "qq_no_at_enabled": True,
         "qq_compatibility_mode": False,
         "server_name": "剑胆琴心",
@@ -349,14 +377,15 @@ def templates():
         },
     )
     card = (ROOT / "public/demos/card-current.png").as_uri()
-    for key, job, kind, power in (
-        ("equip", "惊羽诀", "秘境挑战", 41720),
-        ("equip-arena", "惊羽诀", "竞技对抗", 40908),
-        ("equip-tianluo", "天罗诡道", "秘境挑战", 41437),
+    for key, job, kind, power, template_name in (
+        ("equip", "惊羽诀", "秘境挑战", 41720, "plugin_jx3/角色属性.html"),
+        ("equip-arena", "惊羽诀", "竞技对抗", 40908, "plugin_jx3/角色属性.html"),
+        ("equip-tianluo", "天罗诡道", "秘境挑战", 41437, "plugin_jx3/角色属性.html"),
+        ("equip-theme", "惊羽诀", "秘境挑战", 41720, "plugin_jx3/角色属性_dgyx.html"),
     ):
         yield (
             key,
-            "plugin_jx3/角色属性.html",
+            template_name,
             {
                 "kungfu_name": job,
                 "title": "剑胆琴心 · 叶叶",

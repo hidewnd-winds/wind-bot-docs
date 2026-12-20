@@ -13,7 +13,7 @@ const outfits = [
   { label: "天罗诡道 · 秘境挑战", name: "equip-tianluo", command: "属性 剑胆琴心 叶叶 天罗诡道 秘境挑战" },
 ];
 
-const information: Library = {
+const information = (scene: Scene): Library => ({
   游戏资讯: {
     游戏开服: demo(
       "open",
@@ -44,7 +44,9 @@ const information: Library = {
     查看日常: {
       ...demo(
         "daily",
-        "查询今天或未来 15 天的剑三日常活动。",
+        scene === "group"
+          ? "查询今天或未来 15 天的剑三日常活动；群聊开启「活动主题」后，活动期间图片自动切换为活动风格。"
+          : "查询今天或未来 15 天的剑三日常活动。",
         example("日常 剑胆琴心", picture("daily")),
         example("日常 剑胆琴心 3", picture("daily-later")),
         example("日常", picture("daily")),
@@ -186,7 +188,9 @@ const information: Library = {
     装备属性: {
       ...demo(
         "equipment",
-        "查询装备、属性和装分。点击回复底部的组合切换心法和装备类型。",
+        scene === "group"
+          ? "查询装备、属性和装分。点击回复底部的组合切换心法和装备类型；群聊开启「活动主题」后，活动期间自动切换为活动风格。"
+          : "查询装备、属性和装分。点击回复底部的组合切换心法和装备类型。",
         ...outfits.map((fit, i) => {
           const actions = outfits.map((item, j) => button((j === i ? "✓ " : "") + item.label, "equipment", j));
           return example(fit.command, picture(fit.name, undefined, [actions.slice(0, 2), actions.slice(2)]));
@@ -293,8 +297,8 @@ const information: Library = {
       example("擦边秀 成女", picture("card-pick-female")),
     ),
   },
-};
+});
 
 export function queries(scene: Scene): Library {
-  return { ...information, ...market, ...tools(scene) };
+  return { ...information(scene), ...market, ...tools(scene) };
 }

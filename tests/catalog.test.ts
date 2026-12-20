@@ -43,9 +43,16 @@ test("别名、命令和示例搜索能定位对应模块，并保持同名功�
     ["dps", "dps"],
     ["奇遇图鉴", "album"],
     ["角色统计", "role-stats"],
+    ["试炼秒伤", "trial-dps"],
+    ["试炼dps", "trial-dps"],
+    ["秒伤", "trial-dps"],
   ]) {
     assert.equal(search("group", term)[0].id, id, term);
   }
+  assert.ok(search("group", "活动主题").some((c) => c.id === "set-option"));
+  assert.ok(search("group", "活动风格").some((c) => c.id === "set-option"));
+  assert.ok(!personal.get("daily")!.summary.includes("活动主题"));
+  assert.ok(!personal.get("equipment")!.summary.includes("活动主题"));
   assert.ok(search("group", " 剑胆琴心   叶叶 ").some((c) => c.id === "role"));
   assert.deepEqual(search("group", "无此命令zz"), []);
   assert.ok(search("personal", "主动联系").some((c) => c.id === "contact-on"));

@@ -577,6 +577,104 @@ def queries():
             ],
         },
     )
+    def _fmt_trial_num(value):
+        if value is None:
+            return ("—", "")
+        if value >= 100_000_000:
+            return (f"{value / 100_000_000:.2f}亿", f"{value:,}")
+        if value >= 10_000:
+            return (f"{value / 10_000:.2f}万", f"{value:,}")
+        return (f"{value:,}", "")
+
+    trial_group_meta = {
+        "main": ("标准", "5分 / 3分", "main"),
+        "short": ("短时", "3分 / 2分", "short"),
+        "clone": ("分身", "无秒伤", "clone"),
+    }
+    for key, floor, growth, boss_rows in (
+        (
+            "trial-dps",
+            10,
+            "0.059964",
+            [
+                ("雷神", "short", 6564702, 36471, 54706, ""),
+                ("濯尘", "main", 8835655, 29452, 49087, ""),
+                ("藤原樱奈", "main", 9597879, 31993, 53322, ""),
+                ("苏髓", "main", 10354635, 34515, 57526, ""),
+                ("方鹤影", "main", 8121279, 27071, 45118, "仅计算本体承伤"),
+                ("分身", "clone", 428625, None, None, ""),
+                ("叶冬辰", "main", 11505151, 38351, 63918, ""),
+                ("韦柔丝", "main", 11505151, 38351, 63918, ""),
+                ("子", "short", 6090959, 33839, 50758, ""),
+                ("寅", "short", 6090959, 33839, 50758, ""),
+            ],
+        ),
+        (
+            "trial-dps-20",
+            20,
+            "0.101242",
+            [
+                ("雷神", "short", 14230065, 79056, 118584, ""),
+                ("濯尘", "main", 19152729, 63842, 106404, ""),
+                ("藤原樱奈", "main", 20804975, 69350, 115583, ""),
+                ("苏髓", "main", 22445367, 74818, 124696, ""),
+                ("方鹤影", "main", 17604202, 58681, 97801, "仅计算本体承伤"),
+                ("分身", "clone", 929116, None, None, ""),
+                ("叶冬辰", "main", 24939298, 83131, 138552, ""),
+                ("韦柔丝", "main", 24939298, 83131, 138552, ""),
+                ("子", "short", 13203151, 73351, 110026, ""),
+                ("寅", "short", 13203151, 73351, 110026, ""),
+            ],
+        ),
+    ):
+        max_clear = max(c for _, _, _, c, _, _ in boss_rows if c is not None)
+        max_perfect = max(p for _, _, _, _, p, _ in boss_rows if p is not None)
+        max_hp = max(hp for _, _, hp, _, _, _ in boss_rows)
+        max_clear_short, max_clear_exact = _fmt_trial_num(max_clear)
+        max_perfect_short, max_perfect_exact = _fmt_trial_num(max_perfect)
+        max_hp_short, max_hp_exact = _fmt_trial_num(max_hp)
+        rows = []
+        for idx, (boss_name, grp, hp, clear_dps, perfect_dps, note) in enumerate(boss_rows, 1):
+            group_label, group_timing, group_kind = trial_group_meta[grp]
+            hp_short, hp_exact = _fmt_trial_num(hp)
+            clear_short, clear_exact = _fmt_trial_num(clear_dps)
+            perfect_short, perfect_exact = _fmt_trial_num(perfect_dps)
+            rows.append(
+                {
+                    "index": idx,
+                    "boss": boss_name,
+                    "group_label": group_label,
+                    "group_timing": group_timing,
+                    "group_kind": group_kind,
+                    "hp_short": hp_short,
+                    "hp_exact": hp_exact,
+                    "clear_dps_short": clear_short,
+                    "clear_dps_exact": clear_exact,
+                    "is_peak_clear": clear_dps == max_clear,
+                    "perfect_dps_short": perfect_short,
+                    "perfect_dps_exact": perfect_exact,
+                    "is_peak_perfect": perfect_dps == max_perfect,
+                    "perfect_pct": round(perfect_dps / max_perfect * 100, 2) if perfect_dps is not None else 0,
+                    "note": note,
+                }
+            )
+        yield (
+            key,
+            "试炼秒伤",
+            {
+                "season": "苍生铸世50级",
+                "floor": floor,
+                "boss_count": len(rows),
+                "max_clear_short": max_clear_short,
+                "max_clear_exact": max_clear_exact,
+                "max_perfect_short": max_perfect_short,
+                "max_perfect_exact": max_perfect_exact,
+                "max_hp_short": max_hp_short,
+                "max_hp_exact": max_hp_exact,
+                "hp_growth_text": growth,
+                "rows": rows,
+            },
+        )
     yield (
         "achievement",
         "成就百科",

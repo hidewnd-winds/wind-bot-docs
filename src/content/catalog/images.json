@@ -203,6 +203,12 @@
     "width": 1149,
     "height": 1373
   },
+  "daily-theme": {
+    "file": "daily-theme.jpg",
+    "preview": "daily-theme-small.jpg",
+    "width": 1149,
+    "height": 1504
+  },
   "dps": {
     "file": "dps.jpg",
     "preview": "dps-small.jpg",
@@ -238,6 +244,12 @@
     "preview": "equip-arena-small.jpg",
     "width": 1080,
     "height": 1213
+  },
+  "equip-theme": {
+    "file": "equip-theme.jpg",
+    "preview": "equip-theme-small.jpg",
+    "width": 1080,
+    "height": 1561
   },
   "equip-tianluo": {
     "file": "equip-tianluo.jpg",
@@ -321,49 +333,49 @@
     "file": "group-status.jpg",
     "preview": "group-status-small.jpg",
     "width": 1920,
-    "height": 1656
+    "height": 1690
   },
   "group-status-1": {
     "file": "group-status-1.jpg",
     "preview": "group-status-1-small.jpg",
     "width": 1920,
-    "height": 1656
+    "height": 1690
   },
   "group-status-2": {
     "file": "group-status-2.jpg",
     "preview": "group-status-2-small.jpg",
     "width": 1920,
-    "height": 1656
+    "height": 1690
   },
   "group-status-3": {
     "file": "group-status-3.jpg",
     "preview": "group-status-3-small.jpg",
     "width": 1920,
-    "height": 1656
+    "height": 1690
   },
   "group-status-4": {
     "file": "group-status-4.jpg",
     "preview": "group-status-4-small.jpg",
     "width": 1920,
-    "height": 1656
+    "height": 1690
   },
   "group-status-5": {
     "file": "group-status-5.jpg",
     "preview": "group-status-5-small.jpg",
     "width": 1920,
-    "height": 1656
+    "height": 1690
   },
   "group-status-6": {
     "file": "group-status-6.jpg",
     "preview": "group-status-6-small.jpg",
     "width": 1920,
-    "height": 1656
+    "height": 1690
   },
   "group-status-7": {
     "file": "group-status-7.jpg",
     "preview": "group-status-7-small.jpg",
     "width": 1920,
-    "height": 1656
+    "height": 1690
   },
   "guards": {
     "file": "guards.jpg",
@@ -386,8 +398,8 @@
   "help-group-功能": {
     "file": "help-group-功能.jpg",
     "preview": "help-group-功能-small.jpg",
-    "width": 5631,
-    "height": 2842
+    "width": 5580,
+    "height": 2868
   },
   "help-group-开团": {
     "file": "help-group-开团.jpg",
@@ -440,8 +452,8 @@
   "help-personal-总览": {
     "file": "help-personal-总览.jpg",
     "preview": "help-personal-总览-small.jpg",
-    "width": 4999,
-    "height": 3201
+    "width": 5353,
+    "height": 2990
   },
   "help-personal-订阅": {
     "file": "help-personal-订阅.jpg",
@@ -802,6 +814,18 @@
     "preview": "trial.jpg",
     "width": 960,
     "height": 1065
+  },
+  "trial-dps": {
+    "file": "trial-dps.jpg",
+    "preview": "trial-dps.jpg",
+    "width": 960,
+    "height": 1147
+  },
+  "trial-dps-20": {
+    "file": "trial-dps-20.jpg",
+    "preview": "trial-dps-20.jpg",
+    "width": 960,
+    "height": 1147
   },
   "trial-rank": {
     "file": "trial-rank.jpg",

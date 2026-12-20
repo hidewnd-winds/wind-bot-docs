@@ -1203,6 +1203,12 @@
               "subheading": ""
             },
             {
+              "description": "试炼首领秒伤",
+              "usage": "试炼秒伤｜试炼dps｜秒伤 [层数]",
+              "tag": "1～120 层，省略默认 10",
+              "subheading": ""
+            },
+            {
               "description": "奇遇攻略",
               "usage": "奇遇攻略｜前置｜奇遇条件｜攻略 <奇遇名>",
               "tag": "",
@@ -2774,6 +2780,12 @@
               "description": "技能加速阈值",
               "usage": "急速阈值｜加速阈值｜急速｜加速 <技能CD秒数>",
               "tag": "",
+              "subheading": ""
+            },
+            {
+              "description": "试炼首领秒伤",
+              "usage": "试炼秒伤｜试炼dps｜秒伤 [层数]",
+              "tag": "1～120 层，省略默认 10",
               "subheading": ""
             },
             {
