@@ -43,7 +43,6 @@ const preview = ref(false);
             :examples="[authorization.examples[0]]"
             :hold="preview"
             :admin="true"
-            :private-only="false"
           />
         </div>
       </div>

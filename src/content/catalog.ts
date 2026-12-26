@@ -57,6 +57,7 @@ const variants = new Set([
   "choose",
   "news-card",
   "purchase",
+  "promo-code",
   "orders",
   "pet-rest",
 ]);

@@ -16,5 +16,17 @@ export function helpDemo(scene: Scene) {
     const half = Math.ceil(actions.length / 2);
     return example(command, picture(image, undefined, [actions.slice(0, half), actions.slice(half)]));
   });
-  return demo("help", "查看命令分类和完整用法。", ...examples);
+  if (scene === "group") {
+    const access = examples[targets.indexOf("高级授权")];
+    for (const topic of ["会员", "优惠码", "兑换码"]) {
+      examples.push(example("帮助 " + topic, access.messages[1]));
+    }
+  }
+  return demo(
+    "help",
+    scene === "group"
+      ? "查推送发「帮助 订阅」，查套餐和用码方式发「帮助 高级授权」。"
+      : "查看个人机器人命令分类和完整用法。",
+    ...examples,
+  );
 }

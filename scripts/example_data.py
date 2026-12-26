@@ -176,7 +176,12 @@ def templates():
             "jx3_paused": False,
             "weibo_paused": False,
         },
-        "subscription_panel": None,
+        "subscription_panel": {
+            "enabled": True,
+            "remaining_ms": 12 * 86_400_000 + 12 * 3_600_000,
+            "balance": "5.00 元",
+            "invite_code": "DEMOONLY",
+        },
         "donation_hint": "",
     }
     # 和网页状态菜单共用位序，依次记录关闭机器人、智能助手和群搭话。
@@ -510,21 +515,21 @@ def templates():
     )
     # 套餐、金额和二维码都不使用真实数据，付款区仅显示说明文字。
     disabled = '<svg xmlns="http://www.w3.org/2000/svg" width="220" height="220"><rect width="220" height="220" fill="#fff"/><text x="110" y="105" font-size="18" text-anchor="middle">仅供演示</text><text x="110" y="135" font-size="16" text-anchor="middle">无法扫码付款</text></svg>'
-    yield (
-        "order",
-        "plugin_subscription/payment.html",
-        {
-            "product_name": "王二喵高级订阅 · 示例",
-            "plan_name": "示例方案",
-            "plan_scheme": "",
-            "days": "—",
-            "amount": "—",
-            "order_id": "DEMO-01",
-            "agent_credit": "—",
-            "expires_at": "示例时间",
-            "qr_size": 220,
-            "qr_source": "data:image/svg+xml;base64," + b64encode(disabled.encode("utf-8")).decode(),
-        },
+    order = {
+        "product_name": "王二喵高级订阅 · 示例",
+        "plan_name": "示例方案",
+        "plan_scheme": "",
+        "days": 30,
+        "amount": "20.00",
+        "order_id": "DEMO-01",
+        "agent_credit": "5.00",
+        "expires_at": "示例时间",
+        "qr_size": 220,
+        "qr_source": "data:image/svg+xml;base64," + b64encode(disabled.encode("utf-8")).decode(),
+    }
+    yield "order", "plugin_subscription/payment.html", order
+    yield "order-promo", "plugin_subscription/payment.html", dict(
+        order, order_id="DEMO-02", original="20.00", discount="4.00", amount="16.00",
     )
     yield (
         "career",

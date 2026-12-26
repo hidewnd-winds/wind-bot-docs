@@ -73,7 +73,7 @@ export function serverDemo(scene: Scene) {
 }
 
 const pushMenu = {
-  text: "推送管理\n剑三：日常、开服 · 分类未暂停\n微博：剑网3官方微博 · 分类未暂停\n地震：已关闭 · 分类未暂停\n分类暂停不删除订阅，恢复分类不会新增订阅。仅群主、管理员或超管可修改。",
+  text: "推送管理\n剑三：日常、开服 · 分类未暂停\n微博：剑网3官方微博 · 分类未暂停\n地震：已关闭 · 分类未暂停\n分类暂停不删除订阅，恢复分类不会新增订阅。仅群主或群管理员可修改。",
   links: [
     send("剑三订阅", "subscriptions"),
     send("微博订阅", "weibo"),
@@ -161,7 +161,7 @@ export const management: Library = {
     查看bot配置: {
       ...demo(
         "status",
-        "查看本群配置、插件和订阅状态。管理人员可以直接操作面板。",
+        "查看本群配置、推送、订阅时长和 Agent 余额。群主和群管理员可以操作面板。",
         example("群状态", statusPanels[0]),
       ),
       panels: statusPanels,
@@ -179,7 +179,7 @@ export const management: Library = {
       "setting",
       "在参数名后查看当前值，名称可从「群参数」查询。",
       example("群参数 日常显示格式", "日常显示格式：图片"),
-      example("群参数 群ID", "群ID：DEMO_GROUP\n请将此标识提供给机器人管理员，用于私聊配置本群参数。"),
+      example("群参数 群ID", "群ID：DEMO_GROUP"),
       example("群参数 活动主题", "活动主题：关闭"),
     ),
     更新群参数: {
@@ -204,7 +204,7 @@ export const management: Library = {
     },
     迁移群配置: demo(
       "migrate",
-      "将原群配置迁入当前群，操作前核对来源群和目标群。",
+      "将原群配置和推送订阅复制到当前群。高级订阅时长仍归原群。操作前核对来源群和目标群。",
       example(
         "迁移配置 123456789",
         "已将群 123456789 的配置复制到当前群，源群保持不变。\n群参数 8 项\n剑三订阅 1 份\n微博订阅 1 项\n黑名单/避雷清单 1 项\n定时提醒 1 条\n新提醒编号：#3",
@@ -222,8 +222,8 @@ export const management: Library = {
     ),
     功能授权: demo(
       "passphrase",
-      "在需要授权的群中兑换已取得的暗号，示例暗号无效。",
-      example("暗号 示例暗号", "暗号兑换成功，本群已获得高级功能授权。"),
+      "在目标群发送收到的剑三暗号，开通授权功能。示例暗号无效。",
+      example("暗号 示例暗号", "暗号兑换成功，本群已可使用全部标有「授权功能」的命令。"),
     ),
     绑定服务器: serverDemo("group"),
   },

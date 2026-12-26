@@ -122,7 +122,6 @@ async function copy(kind: "链接" | "命令") {
       :examples="command.examples"
       :hold="pickerOpen || copied === '命令' || !!manual"
       :title="command.title"
-      :private-only="command.id === 'set-token'"
       :admin="command.id === 'help' || command.id === 'status' || command.condition.includes('群管理')"
     />
   </article>

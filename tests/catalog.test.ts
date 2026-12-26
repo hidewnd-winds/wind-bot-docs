@@ -26,10 +26,33 @@ test("公开展示目录逐条匹配，不混入超管、私聊专属或仅群�
   for (const id of ["signup", "share-roles", "pet", "feedback", "plans"])
     assert.ok(group.has(id) && !personal.has(id));
   for (const id of ["intro", "profile", "companion", "memory"]) assert.ok(personal.has(id) && !group.has(id));
-  assert.match(group.get("orders")!.condition, /仅在高级订阅开放时可用/);
+  assert.match(group.get("purchase")!.condition, /仅在高级订阅开放时可用/);
+  assert.doesNotMatch(group.get("orders")!.condition, /仅在高级订阅开放时可用/);
   assert.match(personal.get("daily-format")!.examples[0].command, /更新个人参数/);
   assert.match(group.get("daily-format")!.examples[0].command, /更新群参数/);
   assert.ok(!personal.get("subscribe")!.condition.includes("群管理"));
+});
+
+test("会员、用码和推送各自可查，公开手册只包含用户可操作的内容", () => {
+  for (const [term, id] of [
+    ["会员", "plans"], ["VIP", "plans"], ["群会员", "plans"], ["高级订阅", "plans"],
+    ["优惠码", "promo-code"], ["折扣码", "promo-code"], ["立减码", "promo-code"],
+    ["兑换码", "duration-code"], ["时长码", "duration-code"], ["群订阅状态", "remaining"],
+    ["我的订单", "orders"], ["群邀请码", "invite"], ["订阅", "subscriptions"],
+  ]) {
+    assert.equal(search("group", term)[0]?.id, id, term);
+    if (term !== "订阅") assert.ok(!personal.has(id));
+  }
+  assert.deepEqual(group.get("promo-code")!.examples.map((e) => e.command), [
+    "开启高级订阅 示例方案 优惠码 示例码", "订阅续费 示例方案 优惠码 示例码",
+  ]);
+  assert.equal(group.get("duration-code")!.examples[0].command, "兑换 示例时长码");
+  for (const text of ["帮助 会员", "帮助 优惠码", "帮助 兑换码"]) {
+    assert.equal(group.get("help")!.examples.find((e) => e.command === text)?.messages[1].image, "help-group-高级授权");
+  }
+  assert.match(group.get("orders")!.summary, /暂停销售后仍可查历史订单/);
+  assert.doesNotMatch(JSON.stringify([...group.values(), ...personal.values()]),
+    /超管|后台|补发高级订阅|创建兑换码|兑换码列表|更新群配置 <群ID>|更新群配置 DEMO_GROUP/);
 });
 
 test("别名、命令和示例搜索能定位对应模块，并保持同名功能按分类分离", () => {

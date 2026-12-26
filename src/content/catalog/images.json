@@ -333,49 +333,49 @@
     "file": "group-status.jpg",
     "preview": "group-status-small.jpg",
     "width": 1920,
-    "height": 1690
+    "height": 1905
   },
   "group-status-1": {
     "file": "group-status-1.jpg",
     "preview": "group-status-1-small.jpg",
     "width": 1920,
-    "height": 1690
+    "height": 1905
   },
   "group-status-2": {
     "file": "group-status-2.jpg",
     "preview": "group-status-2-small.jpg",
     "width": 1920,
-    "height": 1690
+    "height": 1905
   },
   "group-status-3": {
     "file": "group-status-3.jpg",
     "preview": "group-status-3-small.jpg",
     "width": 1920,
-    "height": 1690
+    "height": 1905
   },
   "group-status-4": {
     "file": "group-status-4.jpg",
     "preview": "group-status-4-small.jpg",
     "width": 1920,
-    "height": 1690
+    "height": 1905
   },
   "group-status-5": {
     "file": "group-status-5.jpg",
     "preview": "group-status-5-small.jpg",
     "width": 1920,
-    "height": 1690
+    "height": 1905
   },
   "group-status-6": {
     "file": "group-status-6.jpg",
     "preview": "group-status-6-small.jpg",
     "width": 1920,
-    "height": 1690
+    "height": 1905
   },
   "group-status-7": {
     "file": "group-status-7.jpg",
     "preview": "group-status-7-small.jpg",
     "width": 1920,
-    "height": 1690
+    "height": 1905
   },
   "guards": {
     "file": "guards.jpg",
@@ -423,7 +423,7 @@
     "file": "help-group-群管理.jpg",
     "preview": "help-group-群管理-small.jpg",
     "width": 3300,
-    "height": 2003
+    "height": 2028
   },
   "help-group-订阅": {
     "file": "help-group-订阅.jpg",
@@ -434,8 +434,8 @@
   "help-group-高级授权": {
     "file": "help-group-高级授权.jpg",
     "preview": "help-group-高级授权-small.jpg",
-    "width": 1684,
-    "height": 950
+    "width": 2492,
+    "height": 1469
   },
   "help-personal-个人管理": {
     "file": "help-personal-个人管理.jpg",
@@ -568,6 +568,12 @@
     "preview": "order.jpg",
     "width": 640,
     "height": 678
+  },
+  "order-promo": {
+    "file": "order-promo.jpg",
+    "preview": "order-promo.jpg",
+    "width": 640,
+    "height": 750
   },
   "patch": {
     "file": "patch.jpg",

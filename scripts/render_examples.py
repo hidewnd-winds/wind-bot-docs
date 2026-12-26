@@ -22,11 +22,11 @@ def samples():
     for personal, targets in ((False, HELP_TARGETS), (True, PERSONAL_HELP_TARGETS)):
         for target in targets:
             scene = "personal" if personal else "group"
-            # 只生成公开分类，不访问订阅配置，也不把超管图放入静态目录。
+            # 群聊示例按订阅开放时的公开目录渲染，不读取实际群配置。
             yield (
                 f"help-{scene}-{target}",
                 "plugin_manager/command_help.html",
-                help_context(target, personal=personal),
+                help_context(target, personal=personal, paid_subscription=not personal),
             )
     yield from templates()
     for key, name, payload in queries():

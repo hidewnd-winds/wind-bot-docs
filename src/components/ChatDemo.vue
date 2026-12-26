@@ -14,7 +14,6 @@ const props = defineProps<{
   examples: Example[];
   hold: boolean;
   admin: boolean;
-  privateOnly: boolean;
 }>();
 const selected = defineModel<number>({ required: true });
 const example = computed(() => props.examples[selected.value]);
@@ -145,7 +144,7 @@ onBeforeUnmount(() => {
         :inert="i >= shown"
         :message="msg"
         :sizing="n !== selected"
-        :group="scene === 'group' && !privateOnly"
+        :group="scene === 'group'"
         :admin="admin"
         :title="title"
         @action="act($event, i)"
